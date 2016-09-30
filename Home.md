@@ -2,7 +2,7 @@ Welcome to the plinius wiki!
 
 Book XXXII starts on Folio 2 verso
 
-Weird Symbol: ![](https://postimg.org/image/3wbpop795/)
+Weird Symbol: ![](https://s12.postimg.org/piqq5q5tp/Weird_picture.png/)
 What is this???
 List of Apperance (thus far)
 -Folio 8 verso
