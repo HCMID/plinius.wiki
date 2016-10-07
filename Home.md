@@ -65,3 +65,4 @@ Several points where an extra line is added at the bottom of the right column on
 Folio 73, verso, indentation in left column (word rubbed out?),also, crammed in line near gutter and e-dent on next line in right colum
 
 Folio 76 recto, heading and beginning of contents for book 35
+Folio 77 verso, end of table of contents, beginning of book 35 text
