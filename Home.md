@@ -58,3 +58,6 @@ Folio 51 verso, text of book 34 begins
 Folio 54 verso, large text break, middle of left column
 
 Folio 55 verso, "num tribus", marginal note far left of the page
+
+
+Several points where an extra line is added at the bottom of the right column on a recto page if the word is not complete on the line above. Maybe to prevent word from not being visible at at once? ex. 57 recto
