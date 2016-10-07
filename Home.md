@@ -72,3 +72,5 @@ Folio 80 recto, 2 more edents one in each column
 
 Folio 82 recto, another mysterious stain
  - verso, marginal note - correcting text lost by stain?
+
+Folio 83 recto, another edent, right column
