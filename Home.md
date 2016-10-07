@@ -40,3 +40,6 @@ Other Stuff
 
 Table of Contents - Folio 1, recto through Folio 2, recto
 marginal note, Folio 18, recto
+Another table of Contents - book 33(?) - Folio 25, recto
+table of contnets ends - folio 26, verso 
+ - book number above beginning of text, "proemiun", in same hand writting as book number
