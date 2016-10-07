@@ -26,6 +26,16 @@ List of Apperance (thus far)
 * 21 verso
 * 22 verso
 * 23 recto
-*25 recto marks the beginning of book 33
+*28 recto weird symbol
+
+Other Stuff
+*27 recto there's something here...
+*25 recto has table of contents for book 33
+*26 Verso actual start of book 33
+*34 recto another weird symbol
+*35 recto another weird symbol
+*38 recto yet ANOTHER WEIRD SYMBOL
+*49 verso Book XXXIV starts
+
 
 Table of Contents - Folio 1, recto through Folio 2, recto
