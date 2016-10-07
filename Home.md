@@ -39,3 +39,4 @@ Other Stuff
 
 
 Table of Contents - Folio 1, recto through Folio 2, recto
+marginal note, Folio 18, recto
