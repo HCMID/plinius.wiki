@@ -68,3 +68,4 @@ Folio 76 recto, heading and beginning of contents for book 35
 Folio 77 verso, end of table of contents, beginning of book 35 text
 
 Folio 79 verso, 3 edents: 2 in left column, 1 in right
+Folio 80 recto, 2 more edents one in each column
