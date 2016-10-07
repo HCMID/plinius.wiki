@@ -69,3 +69,6 @@ Folio 77 verso, end of table of contents, beginning of book 35 text
 
 Folio 79 verso, 3 edents: 2 in left column, 1 in right
 Folio 80 recto, 2 more edents one in each column
+
+Folio 82 recto, another mysterious stain
+ - verso, marginal note - correcting text lost by stain?
