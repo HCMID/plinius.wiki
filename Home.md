@@ -56,3 +56,5 @@ Folio 49, verso, Heading for book 34
 Folio 50 recto, table of contents book 34 
 Folio 51 verso, text of book 34 begins
 Folio 54 verso, large text break, middle of left column
+
+Folio 55 verso, "num tribus", marginal note far left of the page
