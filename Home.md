@@ -55,3 +55,4 @@ Folio 47, verso - 2 edents - "Scipio" and "Tum", both in the right column
 Folio 49, verso, Heading for book 34
 Folio 50 recto, table of contents book 34 
 Folio 51 verso, text of book 34 begins
+Folio 54 verso, large text break, middle of left column
