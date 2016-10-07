@@ -49,3 +49,5 @@ Folio  27 verso, Intertextual addition, in right column
 Folio 32 recto, medieval coffee stain?, shows through to 32 verso
 
 Folio 46 rect - interesting two numbers and a box around a roman numeral, following "hs" - probably referencing sesterces.
+
+Folio 47, verso - 2 edents - "Scipio" and "Tum", both in the right column
