@@ -62,7 +62,7 @@ Folio 55 verso, "num tribus", marginal note far left of the page
 
 Several points where an extra line is added at the bottom of the right column on a recto page if the word is not complete on the line above. Maybe to prevent word from not being visible at at once? ex. 57 recto
 
-Folio 73, verso, indentation in left column (word rubbed out?),also, crammed in line near gutter and e-dent on next line in right colum
+Folio 73, verso, indentation in left column (word rubbed out?),also, crammed in line near gutter and e-dent on next line in right column
 
 Folio 76 recto, heading and beginning of contents for book 35
 Folio 77 verso, end of table of contents, beginning of book 35 text
@@ -75,4 +75,28 @@ Folio 82 recto, another mysterious stain
 
 Folio 83 recto, another edent, right column
 - verso, another edent
+
+Mausoleum of Hallicarnassus folio 112, recto
+
+127 - whole, interesting side note in column
+128 - recto - note at bottom of age
+135, recto - book 37, table of contents begins
+138 recto - table of contents ends
+
+142, recto - interesting discoloration
+
+146 verso - completely blank
+149 "c.6" and  "t" shaped note inside text
+
+153 - hole
+
+164 - c.13 and a "t" within text and other note
+
+165 verso "t" + C.19, end "EXPLICIT"
+
+rest, blank pages
+167- not numbered
+
+
+
 
