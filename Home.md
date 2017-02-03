@@ -1,5 +1,11 @@
 Welcome to the plinius wiki!
 
+Editing notes
+1) Table of contents. Within section heading divisions, it will be "n=0"
+
+
+
+
 Book XXXII starts on Folio 2 verso
 
 Weird Symbol: 
@@ -105,3 +111,5 @@ Book 37 - Folio
 
 
 Notes
+
+
