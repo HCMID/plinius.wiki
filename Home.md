@@ -22,8 +22,8 @@ Editing notes
 
 6) for a correction with in text by scribe 
 "<choice>
-<sic> _____ </sic>
-<corr>______</corr>
+< sic > _____ < /sic >
+< corr >______< /corr >
 <choice>"
 
 7)for abbreviation and expansion
