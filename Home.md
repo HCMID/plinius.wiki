@@ -17,6 +17,10 @@ Editing notes
 
 4) highstop in manuscript, indicated by ":"
 
+5) a)for ethnic group, use rs type "ethnic"
+   b)for adjectival place name use rs type "geographic"
+
+
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
