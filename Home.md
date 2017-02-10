@@ -20,6 +20,13 @@ Editing notes
 5) a)for ethnic group, use rs type "ethnic"
    b)for adjectival place name use rs type "geographic"
 
+6) for a correction with in text by scribe 
+<choice>
+<sic> _____ </sic>
+<corr>______</corr>
+<choice>
+
+
 
 
 
