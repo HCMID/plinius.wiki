@@ -1,11 +1,18 @@
 Welcome to the plinius wiki!
 
+
+
+
+
+
 Editing notes
 1) Table of contents. Within section heading divisions, it will be "n=0"
 
+2) At this point(beginning of book 36), the capitol letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by roman numerals in the Loeb edition. (2/10/2017)
 
 
 
+Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
 Weird Symbol: 
