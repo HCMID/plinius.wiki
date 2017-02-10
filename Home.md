@@ -26,6 +26,13 @@ Editing notes
 <corr>______</corr>
 <choice>
 
+7)for abbreviation and expansion
+<choice> 
+<abbr> </abbr>
+<expan> </expan>
+</choice>
+
+8) for an abbreviation followed by a highstop-like symbol/abbreviation symbol, mark with " ' " (apostrophe)
 
 
 
