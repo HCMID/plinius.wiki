@@ -13,7 +13,7 @@ Editing notes
 
 2) At this point(beginning of book 36), the capitol letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by roman numerals in the Loeb edition. (2/10/2017)
 
-3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et *** (citation))
+3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et (e)
 
 4) highstop in manuscript, indicated by ":"
 
