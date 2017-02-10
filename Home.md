@@ -58,54 +58,42 @@ table of contnets ends - folio 26, verso
  - book number above beginning of text, "proemiun", in same hand writting as book number
 
 Folio  27 verso, Intertextual addition, in right column
-
 Folio 32 recto, medieval coffee stain?, shows through to 32 verso
-
 Folio 46 rect - interesting two numbers and a box around a roman numeral, following "hs" - probably referencing sesterces.
-
 Folio 47, verso - 2 edents - "Scipio" and "Tum", both in the right column
-
 Folio 49, verso, Heading for book 34
 Folio 50 recto, table of contents book 34 
 Folio 51 verso, text of book 34 begins
 Folio 54 verso, large text break, middle of left column
-
 Folio 55 verso, "num tribus", marginal note far left of the page
-
 
 Several points where an extra line is added at the bottom of the right column on a recto page if the word is not complete on the line above. Maybe to prevent word from not being visible at at once? ex. 57 recto
 
 Folio 73, verso, indentation in left column (word rubbed out?),also, crammed in line near gutter and e-dent on next line in right column
-
 Folio 76 recto, heading and beginning of contents for book 35
 Folio 77 verso, end of table of contents, beginning of book 35 text
-
 Folio 79 verso, 3 edents: 2 in left column, 1 in right
 Folio 80 recto, 2 more edents one in each column
-
 Folio 82 recto, another mysterious stain
  - verso, marginal note - correcting text lost by stain?
-
 Folio 83 recto, another edent, right column
 - verso, another edent
+Folio 112, recto, notable monument: Mausoleum of Hallicarnassus 
+Folio 127, recto and verso, interesting side note in column
+Folio 128, recto - note at bottom of age
+Folio 135, recto - book 37, table of contents begins
+Folio 138 recto - table of contents ends
 
-Mausoleum of Hallicarnassus folio 112, recto
+Folio 142, recto - interesting discoloration
 
-127 - whole, interesting side note in column
-128 - recto - note at bottom of age
-135, recto - book 37, table of contents begins
-138 recto - table of contents ends
+Folio 146 verso - completely blank
+Folio 149 "c.6" and  "t" shaped note inside text
 
-142, recto - interesting discoloration
+Folio 153 - hole
 
-146 verso - completely blank
-149 "c.6" and  "t" shaped note inside text
+Folio 164 - c.13 and a "t" within text and other note
 
-153 - hole
-
-164 - c.13 and a "t" within text and other note
-
-165 verso "t" + C.19, end "EXPLICIT"
+Folio 165 verso "t" + C.19, end "EXPLICIT"
 
 rest, blank pages
 167- not numbered
