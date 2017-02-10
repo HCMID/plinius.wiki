@@ -21,12 +21,14 @@ Editing notes
    b)for adjectival place name use rs type "geographic"
 
 6) for a correction with in text by scribe 
+
 < choice >
 < sic > _____ < /sic >
 < corr >______< /corr >
 < choice >
 
 7)for abbreviation and expansion
+
 < choice > 
 < abbr > ____ < /abbr >
 < expan > ____ < /expan >
