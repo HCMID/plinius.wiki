@@ -1,7 +1,10 @@
 Welcome to the plinius wiki!
 
 
-
+Table of Contents with in the Bamberg manuscript
+Book - Folio 1 recto (img. 5) - Folio 2 recto (img.7)
+Book 36 - -108 recto
+Book 37 - Folio
 
 
 
@@ -10,10 +13,15 @@ Editing notes
 
 2) At this point(beginning of book 36), the capitol letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by roman numerals in the Loeb edition. (2/10/2017)
 
+3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et *** (citation))
+
+4) highstop in manuscript, indicated by ":"
+
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
+
 
 Weird Symbol: 
 ![](https://s12.postimg.org/piqq5q5tp/Weird_picture.png/)
