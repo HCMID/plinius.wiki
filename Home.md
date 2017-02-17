@@ -43,7 +43,7 @@ Editing notes
 
 11) Macron indicates "m", .e.g. etia(macron)num
 
-
+10) We previously thought that all low stops were periods. This may not be the case, since some low stops may be used more like a coma than a period (36.1, folio 220, recto " patem. huc illuc ". All low stops, whether they may behave as a coma or period, will be marked with a period .
 
 
 
