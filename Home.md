@@ -43,6 +43,7 @@ Editing notes
 
 
 
+
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
