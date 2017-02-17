@@ -38,7 +38,7 @@ Editing notes
 
 9) "quib" is short for "quibus"
 
-10) Upside down "carat" (^) at the end of a line seems to indicate a word break (as in English when a hyphen is used at the end of a line to indicate continuation of a word. This corresponds to a dot (or dots?) on the letter(s) that continue that word on the next line. To indicate this in our markup, we will use
+10) Section I: ipsa^e.Upside down "carat" (^) at the end of a line seems to indicate that the word continues on the next line (as in English when a hyphen is used at the end of a line to indicate continuation of a word). In this case, what appears at the end of a line is "ipsa" and the word finishes with an "e" on the next line to create the word ipsae. In this case, though, the scribe seems to have decided that the "e" is a mistake and has put a dot over it to delete it. (So perhaps the ms being copied has "ipsae" and the scribe thinks it needs to be corrected?)
 
 
 
