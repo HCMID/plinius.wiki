@@ -36,6 +36,8 @@ Editing notes
 
 8) for an abbreviation followed by a highstop-like symbol/abbreviation symbol, mark with " ' " (apostrophe)
 
+9) "quib" is short for "quibus"
+
 
 
 
