@@ -38,6 +38,8 @@ Editing notes
 
 9) "quib" is short for "quibus"
 
+10) Upside down "carat" (^) at the end of a line seems to indicate a word break (as in English when a hyphen is used at the end of a line to indicate continuation of a word. This corresponds to a dot (or dots?) on the letter(s) that continue that word on the next line. To indicate this in our markup, we will use
+
 
 
 
