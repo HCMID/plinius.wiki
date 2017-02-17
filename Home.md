@@ -16,6 +16,7 @@ Editing notes
 3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et (e)
 
 4) highstop in manuscript, indicated by ":"
+ 
 
 5) a)for ethnic group, use rs type "ethnic"
    b)for adjectival place name use rs type "geographic"
