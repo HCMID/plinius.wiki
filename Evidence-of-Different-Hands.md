@@ -1,0 +1,4 @@
+![](http://i.imgur.com/ciswGnJ.png)
+![](http://i.imgur.com/6lpoqE9.png)
+
+Two different instances of D's; possibly from diffrent hands. The first instance found on 106 recto, the other on 106 verso. 
