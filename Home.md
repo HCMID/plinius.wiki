@@ -51,6 +51,10 @@ Editing notes
 
 15) Macron over "m" in a person name is an abbreviation of Marcus. (Folio 108, verso)
 
+16) "Ueru" capitalized, but not at the beginning of a chapter or section. It is in the middle of the text of the column, not e-dented like other capitalized letter with correspond to section headings.
+
+17) apostrophe- like symbol (ex. Folio 108), note with asterisk "*"
+
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
