@@ -47,6 +47,10 @@ Editing notes
 
 13) In Section I, there is a mark at the end of "sine" (in "sine iis") that we cannot identify.
 
+14) For numbers in roman numbers, they will be recorded all in caps. ex. (CCC.LX:) Folio 108, verso
+
+15)
+
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
