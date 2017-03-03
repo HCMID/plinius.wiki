@@ -49,7 +49,7 @@ Editing notes
 
 14) For numbers in roman numbers, they will be recorded all in caps. ex. (CCC.LX:) Folio 108, verso
 
-15)
+15) Macron over "m" in a person name is an abbreviation of Marcus. (Folio 108, verso)
 
 
 
