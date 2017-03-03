@@ -55,6 +55,10 @@ Editing notes
 
 17) apostrophe- like symbol (ex. Folio 108), note with asterisk "*"
 
+18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 
+
+19)
+
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
