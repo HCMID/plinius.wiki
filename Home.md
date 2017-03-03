@@ -57,7 +57,7 @@ Editing notes
 
 18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 
 
-19)
+19) If a Roman name is abbreviated, mark the end with a period. (ex. "m." for M in the Marcus)
 
 
 
