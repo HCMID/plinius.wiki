@@ -61,6 +61,8 @@ Editing notes
 
 20) There is an inconsistency in the way the way the scribe notes Marcus Scaurus. In the first appearance of his name on 108 verso, it is written "Scaurii". Later on the same folio, it is written "Scauri", with first "i" omitted. (Note: the second one is consistent with the Latin in the Loeb addition and the first is not.)
 
+21) On 109 recto, there is a new type of correction. It is a doted underline underneath the original word with the correction written above it. Additionally, there is a a new symbol we are treating as a variant letter form. The e has a  horizontal line on the right upper side of the e in line with the internal bar of the e, and a small dot underneath the e. Therefore, Read h.e- a as hae.
+
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
