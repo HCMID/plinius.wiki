@@ -55,7 +55,7 @@ Editing notes
 
 17) apostrophe- like symbol (ex. Folio 108), note with asterisk "*"
 
-18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 
+18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 3/24/2017: we just encountered the same mistake for a third time--etiannum corrected to etiamnum, at the beginning of Chapter IV.
 
 19) If a Roman name is abbreviated, mark the end with a period. (ex. "m." for M in the Marcus)
 
