@@ -65,6 +65,7 @@ Editing notes
 
 22)We have a ligature mark with an e on 109 recto. It looks like two diagonally stacked boxes below the "e" indicating that it is to be read as "ae". It also looks like a different color ink.
 
+23)On folio 113 verso, section five starts with "Haec sint" within the text. Previous to it, there are "sunt" and "nec" e-dented, which do not correspond to the Loeb. 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
