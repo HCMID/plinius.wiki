@@ -11,7 +11,7 @@ Book 37 - Folio
 Editing notes
 1) Table of contents. Within section heading divisions, it will be "n=0"
 
-2) At this point(beginning of book 36), the capital letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by Roman numerals in the Loeb edition. (2/10/2017) 3/24/2017: At the beginning of Chapter IV this no longer appears to be the case; note the same on folio 113 verso, where section five starts with "Haec sint" within the text. Previous to it, "sunt" and "nec" are e-dented and do not correspond to the Loeb).
+2) At this point(beginning of book 36), the capital letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by Roman numerals in the Loeb edition. (2/10/2017) 3/24/2017: At the beginning of Chapter IV this no longer appears to be the case; note the same on folio 113 verso, where section five starts with "Haec sint" within the text. Previous to it, "sunt" and "nec" are e-dented and do not correspond to the Loeb.)
 
 3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et (e)
 
