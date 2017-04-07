@@ -77,7 +77,11 @@ Editing notes
 
 28) For the word sculptor on Folio 109 verso "scalpendo" has a small "U" shape written above it. At this point we believe it to be the scribe offering n alternate reading of "scalenpeno/sculpendo". The same is repeated with "scalptor/sculptor" on the first column of the next page.
 
-29) Alternate readings will be noted from this point forwards by orig/reg (this is different than "sic/cor")
+29) Alternate readings will be noted from this point forwards by orig/reg , meaning original and regularized. (this is different than "sic/cor")
+< choice >
+< orig > _____ < /orig >
+< reg >______< /reg >
+< choice >
 
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
