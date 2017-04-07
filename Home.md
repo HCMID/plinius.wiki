@@ -73,7 +73,7 @@ Editing notes
 
 26) "Scyllis" and his companion artist appear twice in Folio 109. The companion artist's name first reads as "Diedenus", and later reads as "Dipoenus".
 
-On Folio 109 Verso, there is a symbol which  seems to the indicate where to divide words. It looks like it is an elongeted, light S with the top half is over what seems to be the last the letter in the first word.
+On Folio 109 Verso, there is a symbol which seems to the indicate where to divide words. It looks like it is an elongeted, light S with the top half over  the last the letter in the first word.
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
