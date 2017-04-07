@@ -164,4 +164,7 @@ Notes
 
 Beginning of Chapter IV: there is a symbol over the "a" in "scalpendo" that looks like an upside down carat. We aren't sure what it means.
 
+Folio 4 
+possible appearance of a semi-colon
+
 
