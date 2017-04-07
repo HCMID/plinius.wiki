@@ -67,6 +67,8 @@ Editing notes
 
 23) On Folio 109 Recto, there is an unusual symbol above the word "verat", which looks like an uppercase L. It may be a correction because as it stands the subject of "Scyroni", showing subject/verb disagreement. 
 
+24) On Folio 109 Recto, there is a symbol between the words "questia" and "abiere". Possibly a way of denoting the break between words?
+
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
