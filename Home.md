@@ -69,6 +69,8 @@ Editing notes
 
 24) On Folio 109 Recto, there is a symbol between the words "questia" and "abiere". Possibly a way of denoting the break between words?
 
+25) On Folio 109 Recto, there is a symbol above the word, "protenus". (There exists an alternate spelling, "protinus". This way may be a way of indicating that.)
+
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
