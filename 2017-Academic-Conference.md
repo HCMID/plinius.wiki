@@ -32,7 +32,26 @@
 * Established editorial standards
 * Begun text transcription with TEI 
 ***
-# Manuscript Production
+# Interesting Edits
+* Certain edits raise questions about manuscript traditions
+# “etiam” edit
+![](http://i.imgur.com/q9WYK2O.jpg)
+
+* mistake made twice on the same page
+* correct forms found in manuscript
+* possible reasons: correcting older manuscript, scribe skill level
+***
+# “sculptor” edit
+![](http://i.imgur.com/YQ1LCdo.png)
+
+* mistake made twice in same section
+* possible reasons: correcting older manuscript, scribe skill level
+***
+# “diedenus” and “dipoenus”
+![](http://i.imgur.com/KuXL57l.png)
+
+* different names referencing the same person on the same page in the same context
+* why?
 ***
 # Conclusion 
 ***
