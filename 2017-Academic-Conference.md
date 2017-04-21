@@ -61,7 +61,7 @@
 ***
 # Conclusion 
 ### Inferences 
-* An editor went over the manuscript for revisions
+* An editor possibly went over the manuscript to correct editors 
 
 ### Goals
 * Continue process of text transcription
