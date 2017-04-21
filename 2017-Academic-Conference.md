@@ -1,5 +1,9 @@
 # A Diplomatic Edition of Pliny The Elder's _Natural History_ 
 ### Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, and Will Walker
+
+# What are we doing?
+* Creating a digital, diplomatic edition of this manuscript of Pliny the Elder
+
 ***
 # Gaius Plinius Secundus 
 * 23 CE-79 CE
@@ -23,8 +27,6 @@
 
 [Insert great picture of manuscript here]
 ***
-# What are we doing?
-* Creating a digital, diplomatic edition of this manuscript of Pliny the Elder
 
 ***
 # What has been done so far
@@ -46,7 +48,7 @@
  
 ![](http://i.imgur.com/Zzz16J1.png)
 
-#Formal Analysis (3)
+# Formal Analysis (3)
 * Capitol letters can occur without section markers
 * Relatively devoid of other markings, save the occasional correction or alteration
 
