@@ -26,7 +26,6 @@
 * May be written by a single hand
 
 [Insert great picture of manuscript here]
-***
 
 ***
 # What has been done so far
