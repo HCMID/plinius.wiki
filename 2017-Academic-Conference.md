@@ -62,3 +62,11 @@
 * Professor Ellen Perry
 * Michael Raheb
 * William Walker
+
+***
+
+# Formal Analysis
+* Book begins with Table of Contents (two separate hands?)
+* Book itself is two columns, marked by sections within the writing by edented capitol letters and section markers.
+* Capitol letters can occur without section markers.
+*relatively devoid of other markings, save the occasional correction or alteration.
