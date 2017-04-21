@@ -48,11 +48,14 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Created index of pages
 * Created an index linking the two
 
+---
+
 ## Defining the Character Set and Editorial Standards 
 * Defined which characters are permissible in edition
 * Established easily acceable editorial standards
 * Begun text transcription with TEI
 
+[insert image of pilcrow] 
 
 ---
 
@@ -140,7 +143,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Look further into corrections, see if there are patterns
 * Compare the Bamberg manuscript with other manuscripts of Pliny 
 
-### 
+### Signficance (placeholder)
 * Insight into manuscript tradition
 * Creates openly-usable online resource
 * Knowing how we know what he know 
