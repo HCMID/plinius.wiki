@@ -1,4 +1,4 @@
-# A Diplomatic Edition of Pliny The Elder's _Natural History_
+## A Diplomatic Edition of Pliny's *Natural History*
 
 Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, and Will Walker
 
@@ -6,7 +6,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## What are we doing?
 
-* Creating a digital, diplomatic edition of this manuscript of Pliny the Elder
+* Creating a digital, diplomatic edition of a manuscript of Pliny the Elder
 
 ---
 
@@ -16,7 +16,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * 23 CE-79 CE
 * Roman equestrian from Northern Italy
 * Military career under Vespasian
-* Died in eruption in Vesuvius in 79 CE
+* Died in eruption of Vesuvius in 79 CE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/49/Pliny_the_Elder.png)
 
@@ -33,7 +33,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ## The Bamberg Manuscript
 
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
-* Currently in the Berlin State Library (Staatsbibliothek)
 * Covers books 32- 37 of the Natural History
 * Includes “art history” books on metal, painting, and stone
 * Written in 1st 3rd of 9th c. in the Palace Scriptorium of Louis the Pious
@@ -43,7 +42,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ---
 
-# What has been done so far
+## What has been done so far
 
 * Created an index of images
 * Created index of pages
@@ -58,7 +57,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## Formal Analysis
 
-* Book begins with Table of Contents (two separate hands?)
+* Book begins with Table of Contents
 
 ![](http://i.imgur.com/RTzoYRp.png)
 
@@ -66,7 +65,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## Formal Analysis (2)
 
-* Book itself is two columns, marked by sections within the writing by edented capitol letters and section markers
+* Book itself is two columns, marked by sections within the writing by "edented" capital letters and section markers
 
 ![](http://i.imgur.com/Zzz16J1.png)
 
@@ -75,7 +74,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## Formal Analysis (3)
 
-* Capitol letters can occur without section markers
+* Capital letters can occur without section markers
 * Relatively devoid of other markings, save the occasional correction or alteration
 
 ![](http://i.imgur.com/EqASQJR.png)
@@ -94,7 +93,12 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 
 ## “etiam” edit
+
 ![](http://i.imgur.com/q9WYK2O.jpg)
+
+
+---
+
 
 * Mistake made twice on the same page
 * correct forms found in manuscript
