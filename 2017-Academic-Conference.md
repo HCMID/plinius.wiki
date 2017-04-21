@@ -1,5 +1,5 @@
 # A Diplomatic Edition of Pliny The Elder's _Natural History_ 
-### Presented By Richard Ciolek, Jeffery Dickinson, Melissa Gryan, Michael Raheb, and Will Walker
+### Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, and Will Walker
 ***
 # Gaius Plinius Secundus 
 * 23 CE-79 CE
@@ -32,28 +32,41 @@
 * Established editorial standards
 * Begun text transcription with TEI 
 ***
+# Formal Analysis
+* Book begins with Table of Contents (two separate hands?)
+* Book itself is two columns, marked by sections within the writing by edented capitol letters and section markers
+* Capitol letters can occur without section markers
+* Relatively devoid of other markings, save the occasional correction or alteration
+
 # Interesting Edits
 * Certain edits raise questions about manuscript traditions
 # “etiam” edit
 ![](http://i.imgur.com/q9WYK2O.jpg)
 
-* mistake made twice on the same page
+* Mistake made twice on the same page
 * correct forms found in manuscript
-* possible reasons: correcting older manuscript, scribe skill level
+* Possible reasons: correcting older manuscript, scribe skill level
 ***
 # “sculptor” edit
 ![](http://i.imgur.com/YQ1LCdo.png)
 
-* mistake made twice in same section
-* possible reasons: correcting older manuscript, scribe skill level
+* Mistake made twice in same section
+* Possible reasons: correcting older manuscript, scribe skill level
 ***
 # “diedenus” and “dipoenus”
 ![](http://i.imgur.com/KuXL57l.png)
 
-* different names referencing the same person on the same page in the same context
-* why?
+* Different names referencing the same person on the same page in the same context
+* Why?
 ***
 # Conclusion 
+### Inferences 
+* An editor went over the manuscript for revisions
+
+### Goals
+* Continue process of text transcription
+* Look further into corrections, see if there are patterns
+
 ***
 # HC MID Plinius Team in Full
 * Richard Ciolek
@@ -65,8 +78,4 @@
 
 ***
 
-# Formal Analysis
-* Book begins with Table of Contents (two separate hands?)
-* Book itself is two columns, marked by sections within the writing by edented capitol letters and section markers.
-* Capitol letters can occur without section markers.
-*relatively devoid of other markings, save the occasional correction or alteration.
+
