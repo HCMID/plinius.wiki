@@ -23,8 +23,11 @@
 
 [Insert great picture of manuscript here]
 ***
-# What has been done so far
+# What are we doing?
+* Creating a digital, diplomatic edition of this manuscript of Pliny the Elder
 
+***
+# What has been done so far
 * Created an index of images
 * Created index of pages
 * Created an index linking the two
