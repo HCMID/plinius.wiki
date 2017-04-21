@@ -14,7 +14,7 @@
 * Covers topics including math, ethnography, geography, agriculture, and zoology
 ***
 # The Bamberg Manuscript 
-* Officially: Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, Historia Naturalis
+* Officially: Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
 * Currently in the Berlin State Library (Staatsbibliothek)
 * Covers books 32- 37 of the Natural History
 * Includes “art history” books on metal, painting, and stone
