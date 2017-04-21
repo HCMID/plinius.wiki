@@ -14,7 +14,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 * Roman equestrian from Northern Italy
 * 23 CE-79 CE
-* Military career under the emporer Vespasian
+* Military career under the emperor Vespasian
 * Died in the eruption of Vesuvius in 79 CE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/49/Pliny_the_Elder.png)
