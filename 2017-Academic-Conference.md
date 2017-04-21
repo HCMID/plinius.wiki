@@ -37,9 +37,24 @@
 ***
 # Formal Analysis
 * Book begins with Table of Contents (two separate hands?)
+
+![](http://i.imgur.com/RTzoYRp.png)
+***
+
+# Formal Analysis (2)
 * Book itself is two columns, marked by sections within the writing by edented capitol letters and section markers
+ 
+![](http://i.imgur.com/Zzz16J1.png)
+
+#Formal Analysis (3)
 * Capitol letters can occur without section markers
 * Relatively devoid of other markings, save the occasional correction or alteration
+
+![](http://i.imgur.com/EqASQJR.png)
+
+![](http://i.imgur.com/smDGIqm.png)
+
+***
 
 # Interesting Edits
 * Certain edits raise questions about manuscript traditions
