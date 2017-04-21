@@ -6,17 +6,16 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## What are we doing?
 
-* Creating a digital, diplomatic edition of a manuscript of Pliny the Elder
+* Creating a digital, diplomatic edition of a manuscript of Pliny the Elder.
 
 ---
 
-
 ## Gaius Plinius Secundus
 
-* 23 CE-79 CE
 * Roman equestrian from Northern Italy
-* Military career under Vespasian
-* Died in eruption of Vesuvius in 79 CE
+* 23 CE-79 CE
+* Military career under the emporer Vespasian
+* Died in the eruption of Vesuvius in 79 CE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/49/Pliny_the_Elder.png)
 
@@ -24,8 +23,10 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## _The Natural History_
 
-* 37 books collection of facts
-* Covers topics including math, ethnography, geography, agriculture, and zoology
+* Pliny the Elder's only extent work 
+* Comprises 37 Books
+* Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
+* Manuscripts of Pliny the Elder do not contain the entirety of the work
 
 
 ---
@@ -33,7 +34,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ## The Bamberg Manuscript
 
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
-* Covers books 32- 37 of the Natural History
+* Covers books 32- 37 of the _Natural History_
 * Includes “art history” books on metal, painting, and stone
 * Written in 1st 3rd of 9th c. in the Palace Scriptorium of Louis the Pious
 * May be written by a single hand
@@ -43,12 +44,13 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ---
 
 ## What has been done so far
-
 * Created an index of images
 * Created index of pages
 * Created an index linking the two
-* Defined a character set
-* Established editorial standards
+
+## Defining the Character Set and Editorial Standards 
+* Defined which characters are permissible in edition
+* Established easily acceable editorial standards
 * Begun text transcription with TEI
 
 
@@ -57,22 +59,23 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## Formal Analysis
 
-* Book begins with Table of Contents
+* Book 36 begins with Table of Contents
+* Sections within the text correspond with the table of contents 
 
 ![](http://i.imgur.com/RTzoYRp.png)
 
 ---
 
-## Formal Analysis (2)
+## Formal Analysis 
 
-* Book itself is two columns, marked by sections within the writing by "edented" capital letters and section markers
+* Book itself is two columns twenty-six lines, marked by sections within the writing by "edented" capital letters and section markers
 
 ![](http://i.imgur.com/Zzz16J1.png)
 
 
 ---
 
-## Formal Analysis (3)
+## Formal Analysis
 
 * Capital letters can occur without section markers
 * Relatively devoid of other markings, save the occasional correction or alteration
@@ -102,7 +105,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 * Mistake made twice on the same page
 * correct forms found in manuscript
-* Possible reasons: correcting older manuscript, scribe skill level
+* Possible reasons: oral dictation and transcription, editing pass through 
 
 ---
 
@@ -112,7 +115,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ![](http://i.imgur.com/YQ1LCdo.png)
 
 * Mistake made twice in same section
-* Possible reasons: correcting older manuscript, scribe skill level
+* Possible reasons: oral dictation and transcription, editing pass through 
 
 ---
 
@@ -120,7 +123,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ![](http://i.imgur.com/KuXL57l.png)
 
 * Different names referencing the same person on the same page in the same context
-* Why?
+* Possible reasons: oral dictation and transcription 
 
 
 
@@ -129,10 +132,18 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ## Conclusion
 ### Inferences
 * An editor possibly went over the manuscript to correct editors
+* The scribe may have had the manuscript read to him as he was transcribing it
+* This may be a possible solution for the errors and corrections we've encountered 
 
 ### Goals
 * Continue process of text transcription
 * Look further into corrections, see if there are patterns
+* Compare the Bamberg manuscript with other manuscripts of Pliny 
+
+### 
+* Insight into manuscript tradition
+* Creates openly-usable online resource
+* Knowing how we know what he know 
 
 ---
 
