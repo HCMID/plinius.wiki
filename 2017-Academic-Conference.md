@@ -28,7 +28,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
 * Manuscripts of Pliny the Elder do not contain the entirety of the work
 
-
 ---
 
 ## The Bamberg Manuscript
@@ -39,7 +38,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Written in 1st 3rd of 9th c. in the Palace Scriptorium of Louis the Pious
 * May be written by a single hand
 
-[Insert great picture of manuscript here]
+![](http://i.imgur.com/cl9lr6B.jpg)
 
 ---
 
@@ -65,7 +64,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Book 36 begins with Table of Contents
 * Sections within the text correspond with the table of contents 
 
-![](http://i.imgur.com/RTzoYRp.png)
+![](http://i.imgur.com/u7PB2KR.jpg)
 
 ---
 
