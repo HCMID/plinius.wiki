@@ -132,20 +132,15 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ---
 
 ## Conclusion
-### Inferences
-* An editor possibly went over the manuscript to correct editors
-* The scribe may have had the manuscript read to him as he was transcribing it
-* This may be a possible solution for the errors and corrections we've encountered 
+### Significance of Project
+* Creates an openly-usable online resource
+* Gives insight into the creation of a manuscript
+* This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
 
 ### Goals
 * Continue process of text transcription
 * Look further into corrections, see if there are patterns
-* Compare the Bamberg manuscript with other manuscripts of Pliny 
-
-### Signficance (placeholder)
-* Insight into manuscript tradition
-* Creates openly-usable online resource
-* Knowing how we know what he know 
+* Look for other examples of errors that can be explained by a scribe mishearing the dictation 
 
 ---
 
