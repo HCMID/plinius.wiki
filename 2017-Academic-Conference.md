@@ -54,7 +54,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Established easily acceable editorial standards
 * Begun text transcription with TEI
 
-[insert image of pilcrow] 
+![](http://i.imgur.com/6kJzZoQ.jpg)
 
 ---
 
@@ -99,7 +99,10 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## “etiam” edit
 
-![](http://i.imgur.com/q9WYK2O.jpg)
+![](http://i.imgur.com/xZNuSTp.png)
+
+---
+![](http://i.imgur.com/ZDfyeTA.png)
 
 
 ---
@@ -122,7 +125,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ---
 
 ## “diedenus” and “dipoenus”
-![](http://i.imgur.com/KuXL57l.png)
+![](http://i.imgur.com/TMcLqdP.png)
 
 * Different names referencing the same person on the same page in the same context
 * Possible reasons: oral dictation and transcription 
