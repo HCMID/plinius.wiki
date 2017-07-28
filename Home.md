@@ -83,6 +83,9 @@ Editing notes
 < reg >______< /reg >
 < choice >
 
+30) a)for numbers (cardinal and ordinal), use num element with "type" attribute equal to either  "cardinal"  or "ordinal", and a "value" attribute giving the numeric value.  Example:  `<num type="ordinal" value="60">lx</num>`
+
+
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
