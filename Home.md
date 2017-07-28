@@ -75,7 +75,7 @@ Editing notes
 
 27) On Folio 109 Verso, there is a symbol which seems to the indicate where to divide words. It looks like it is an elongated, light S with the top half over  the last the letter in the first word.
 
-28) For the word sculptor on Folio 109 verso "scalpendo" has a small "U" shape written above it. At this point we believe it to be the scribe offering an alternate reading of "scalenpendo/sculpendo". The same is repeated with "scalptor/sculptor" on the first column of the next page.
+28) For the word "sculptor" on Folio 109 verso "scalpendo" has a small "U" shape written above it. At this point we believe it to be the scribe offering an alternate reading of "scalpendo/sculpendo". The same is repeated with "scalptor/sculptor" on the first column of the next page. There is another example over the "o" in "voltuus" Folio 109 verso. The scribe seems to be offering the "u" as an alternate spelling here, too. July 28th, 2017: We're wondering if the "a" of "scalpendo" and the "o" of "voltuus" are both being pronounced "u" during the period of the manuscript.
 
 29) Alternate readings will be noted from this point forwards by orig/reg , meaning original and regularized. (this is different than "sic/cor")
 < choice >
