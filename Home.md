@@ -53,7 +53,7 @@ Editing notes
 
 16) "Ueru" capitalized, but not at the beginning of a chapter or section. It is in the middle of the text of the column, not e-dented like other capitalized letter with correspond to section headings.
 
-17) apostrophe- like symbol (ex. Folio 108), note with asterisk "*"
+17) apostrophe-like symbol (ex. Folio 108), note with asterisk "*". Provisionally, we think it might be an indicator of a change in section/paragraph.
 
 18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 3/24/2017: we just encountered the same mistake for a third time--etiannum corrected to etiamnum, at the beginning of Chapter IV.
 
@@ -61,7 +61,7 @@ Editing notes
 
 20) There is an inconsistency in the way the way the scribe notes Marcus Scaurus. In the first appearance of his name on 108 verso, it is written "Scaurii". Later on the same folio, it is written "Scauri", with first "i" omitted. (Note: the second one is consistent with the Latin in the Loeb addition and the first is not.)
 
-21)  On 109 recto, there is a new type of correction. It is a doted underline underneath the original word with the correction written above it. Additionally, there is a a new symbol we are treating as a variant letter form. The e has a  horizontal line on the right upper side of the e in line with the internal bar of the e, and a small dot underneath the e. Therefore, Read h.e- a as hae. The corrected word looks like a different hand and different ink.
+21)  On 109 recto, there is a new type of correction. It is a dotted underline underneath the original word with the correction written above it. Additionally, there is a a new symbol we are treating as a variant letter form. The e has a  horizontal line on the right upper side of the e in line with the internal bar of the e, and a small dot underneath the e. Therefore, Read h.e- a as hae. The corrected word looks like a different hand and different ink.
 
 22) We have a ligature mark with an e on 109 recto. It looks like two diagonally stacked boxes below the "e" indicating that it is to be read as "ae". It also looks like a different color ink.
 
