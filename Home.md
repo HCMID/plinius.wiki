@@ -151,6 +151,9 @@ Folio 82 recto, another mysterious stain
  - verso, marginal note - correcting text lost by stain?
 Folio 83 recto, another edent, right column
 - verso, another edent
+
+Folio 109 verso, proavos + a deleted 'n'? And then high stop?
+
 Folio 112, recto, notable monument: Mausoleum of Hallicarnassus 
 Folio 127, recto and verso, interesting side note in column
 Folio 128, recto - note at bottom of age
