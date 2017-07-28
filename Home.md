@@ -186,8 +186,6 @@ Book 37 - Folio
 
 Notes
 
-Beginning of Chapter IV: there is a symbol over the "a" in "scalpendo" that looks like an upside down carat. We aren't sure what it means. There is another example over the "o" in "voltuus" Folio 109 verso.
-
 Folio 4 
 possible appearance of a semi-colon
 
