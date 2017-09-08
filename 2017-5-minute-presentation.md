@@ -26,7 +26,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Pliny the Elder's only extent work 
 * Comprises 37 Books
 * Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
-* Manuscripts of Pliny the Elder do not contain the entirety of the work
+
 
 ---
 
@@ -35,8 +35,8 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
 * Covers books 32- 37 of the _Natural History_
 * Includes “art history” books on metal, painting, and stone
-* Written in 1st 3rd of 9th c. in the Palace Scriptorium of Louis the Pious
-* May be written by a single hand
+* Written in 1st 3rd of 9th c.
+
 
 ![](http://i.imgur.com/cl9lr6B.jpg)
 
@@ -68,9 +68,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ---
 
-## Formal Analysis 
-
-* Book itself is two columns twenty-six lines, marked by sections within the writing by "edented" capital letters and section markers
 
 ![](http://i.imgur.com/Zzz16J1.png)
 
@@ -93,45 +90,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Certain edits raise questions about manuscript traditions
 
 
-
----
-
-
-## “etiam” edit
-
-![](http://i.imgur.com/xZNuSTp.png)
-
----
-![](http://i.imgur.com/ZDfyeTA.png)
-
-
----
-
-
-* Mistake made twice on the same page
-* correct forms found in manuscript
-* Possible reasons: oral dictation and transcription, editing pass through 
-
----
-
-
-## “sculptor” edit
-
-![](http://i.imgur.com/YQ1LCdo.png)
-
-* Mistake made twice in same section
-* Possible reasons: oral dictation and transcription, editing pass through 
-
----
-
-## “diedenus” and “dipoenus”
-![](http://i.imgur.com/TMcLqdP.png)
-
-* Different names referencing the same person on the same page in the same context
-* Possible reasons: oral dictation and transcription 
-
-
-
 ---
 
 ## Conclusion
@@ -147,20 +105,3 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ---
 
-## HC MID Plinius Team in Full
-
-* Richard Ciolek
-* Jeffrey Dickinson
-* Melissa Gryan
-* Professor Ellen Perry
-* Michael Raheb
-* William Walker
-
----
-
-## Find our work on Github!
-
-* https://github.com/HCMID/plinius
-
-
----
