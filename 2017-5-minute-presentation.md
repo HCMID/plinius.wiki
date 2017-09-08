@@ -59,32 +59,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 ---
 
 
-## Formal Analysis
-
-* Book 36 begins with Table of Contents
-* Sections within the text correspond with the table of contents 
-
-![](http://i.imgur.com/u7PB2KR.jpg)
-
----
-
-
-![](http://i.imgur.com/Zzz16J1.png)
-
-
----
-
-## Formal Analysis
-
-* Capital letters can occur without section markers
-* Relatively devoid of other markings, save the occasional correction or alteration
-
-![](http://i.imgur.com/EqASQJR.png)
-
-![](http://i.imgur.com/smDGIqm.png)
-
----
-
 ## Interesting Edits
 
 * Certain edits raise questions about manuscript traditions
