@@ -43,9 +43,9 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 
 ---
-# Results Thus Far
+## Results Thus Far
 
-## What has been done so far
+### What has been done so far
 * Defined which characters are permissible in edition
 * Established easily acceptable editorial standards
 * Begun text transcription with TEI
