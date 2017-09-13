@@ -50,7 +50,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ### What has been done so far
 * Defined which characters are permissible in edition
-* Established easily acceptable editorial standards
+* Established easily accessible editorial standards
 * Begun text transcription with TEI
 
 ---
