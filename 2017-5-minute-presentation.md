@@ -43,28 +43,12 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 
 ---
+Results Thus Far
 
 ## What has been done so far
-* Created an index of images
-* Created index of pages
-* Created an index linking the two
-
----
-
-## Defining the Character Set and Editorial Standards 
 * Defined which characters are permissible in edition
-* Established easily acceable editorial standards
+* Established easily acceptable editorial standards
 * Begun text transcription with TEI
-
-![](http://i.imgur.com/6kJzZoQ.jpg)
-
----
-
-
-## Interesting Edits
-
-* Certain edits raise questions about manuscript traditions
-
 
 ---
 
@@ -74,10 +58,9 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Gives insight into the creation of a manuscript
 * This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
 
-### Goals
+### Plans for 2017-2018 Academic Year 
 * Continue process of text transcription
-* Look further into corrections, see if there are patterns
-* Look for other examples of errors that can be explained by a scribe mishearing the dictation 
-
+* Begin indexing the Leiden Manuscript 
+* Begin Comparison of Bamberg to Leiden 
 ---
 
