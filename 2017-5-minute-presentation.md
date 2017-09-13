@@ -32,7 +32,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ---
 
-## The Bamberg Manuscript
+## The Bamberg Manuscript 
 
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
 * Covers books 32- 37 of the _Natural History_
@@ -41,6 +41,9 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ![](https://i.imgur.com/ExLPPd1.png)
 
+--- 
+## Typical Page of Bamberg
+![](https://i.imgur.com/iE4tRri.png)
 
 ---
 ## Results Thus Far
