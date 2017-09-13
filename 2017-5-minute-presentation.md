@@ -25,7 +25,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ## _The Natural History_
 
-* Pliny the Elder's only extent work 
+* Pliny the Elder's only extant work 
 * Comprises 37 Books
 * Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
 
