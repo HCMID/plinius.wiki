@@ -8,6 +8,8 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 * Creating a digital, diplomatic edition of a manuscript of Pliny the Elder.
 
+![](http://i.imgur.com/cl9lr6B.jpg)
+
 ---
 
 ## Gaius Plinius Secundus
@@ -37,8 +39,8 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Includes “art history” books on metal, painting, and stone
 * Written in 1st 3rd of 9th c.
 
+![](https://i.imgur.com/ExLPPd1.png)
 
-![](http://i.imgur.com/cl9lr6B.jpg)
 
 ---
 
