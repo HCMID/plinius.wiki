@@ -1,6 +1,3 @@
-## A Diplomatic Edition of Pliny's *Natural History*
-
-Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, and Will Walker
 
 ---
 
