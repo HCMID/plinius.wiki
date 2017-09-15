@@ -4,10 +4,6 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 
 ---
 
-## What are we doing?
-
-* Creating a digital, diplomatic edition of a manuscript of Pliny the Elder.
-
 ![](http://i.imgur.com/cl9lr6B.jpg)
 
 ---
@@ -28,6 +24,7 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Pliny the Elder's only extant work 
 * Comprises 37 Books
 * Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
+* This includes fun things like monsters
 
 
 ---
@@ -37,21 +34,15 @@ Presented By Richard Ciolek, Jeffrey Dickinson, Melissa Gryan, Michael Raheb, an
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
 * Covers books 32- 37 of the _Natural History_
 * Includes “art history” books on metal, painting, and stone
-* Written in 1st 3rd of 9th c.
+* Written in 1st 3rd of 9th c. 
+* One of the oldest manuscripts of Pliny
+
+---
 
 ![](https://i.imgur.com/ExLPPd1.png)
 
 --- 
-## Typical Page of Bamberg
 ![](https://i.imgur.com/iE4tRri.png)
-
----
-## Results Thus Far
-
-### What has been done so far
-* Defined which characters are permissible in edition
-* Established easily accessible editorial standards
-* Begun text transcription with TEI
 
 ---
 
