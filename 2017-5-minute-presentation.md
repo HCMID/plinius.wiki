@@ -53,6 +53,6 @@
 ## Plans for 2017-2018 Academic Year 
 * Begin indexing the Leiden Manuscript 
 * Begin Comparison of Bamberg to Leiden 
-* Submit application to present and the Classical Association of New England 
+* Submit application to present at the Classical Association of New England 
 ---
 
