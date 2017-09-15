@@ -1,7 +1,6 @@
 
 ---
-
-![](http://i.imgur.com/cl9lr6B.jpg)
+![](https://i.imgur.com/8fnk2t3.png)
 
 ---
 
@@ -23,6 +22,8 @@
 * Covers a wide range of topics including math, ethnography, geography, agriculture, and zoology
 * This includes fun things like monsters
 
+![](http://i.imgur.com/cl9lr6B.jpg)
+
 
 ---
 
@@ -43,15 +44,15 @@
 
 ---
 
-## Conclusion
-### Significance of Project
-* Creates an openly-usable online resource
+## Significance of Project
 * Gives insight into the creation of a manuscript
 * This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
 
+---
+
 ### Plans for 2017-2018 Academic Year 
-* Continue process of text transcription
 * Begin indexing the Leiden Manuscript 
 * Begin Comparison of Bamberg to Leiden 
+* Submit application to present and the Classical Association of New England 
 ---
 
