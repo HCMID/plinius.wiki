@@ -32,7 +32,7 @@
 * Bamberg, Staatsbibliothek, Class. 42 (M.V. 10), Pliny, _Historia Naturalis_
 * Covers books 32- 37 of the _Natural History_
 * Includes “art history” books on metal, painting, and stone
-* Written in 1st 3rd of 9th c. 
+* Written in the late of 9th c. 
 * One of the oldest manuscripts of Pliny
 
 ---
