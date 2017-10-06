@@ -35,6 +35,8 @@ Editing notes
 < expan > ____ < /expan >
 < /choice >
 
+In Folio 119R, in the leftmost column there is an unusual space between what appears to be the end of a sentence and the beginning of the next, however there is no punctuation.  Rich says it's weird.  What do we do?
+
 8) for an abbreviation followed by a highstop-like symbol/abbreviation symbol, mark with " ' " (apostrophe)
 
 9) "quib" followed by a "high stop" is short for "quibus"; "vitib" followed by a high stop is short for "vitibus." Examples on Folio 109, Verso. Abbreviations that end in "b" and are followed by a "high stop" indicate that the ending "us" should be supplied. (This works because Latin words don't end in the letter "b," so if a word SEEMS to end in the letter "b", it must be an abbreviation. If a high stop follows, say, the letter "n", it's probably just a regular high stop, because Latin words frequently end in the letter "n.")
