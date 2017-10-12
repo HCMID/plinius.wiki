@@ -1,0 +1,101 @@
+
+
+
+Editing notes
+
+Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
+Book XXXII starts on Folio 2 verso
+
+
+Weird Symbol:
+![](https://s12.postimg.org/piqq5q5tp/Weird_picture.png/)
+
+What is this???
+List of Apperance (thus far)
+* -Folio 8 verso
+* -Folio 11 recto
+* -Folio 12 recto
+* -Folio 12 Verso
+* -Folio 15 Verso
+* -Folio 8 verso
+* -Folio 11 recto
+* -Folio 12 recto
+* -Folio 12 Verso
+* -Folio 15 Verso
+* -Folio 17 recto
+* 17 Verso
+*18 Verso
+* 19 recto
+* 19 verso
+* 20 recto
+* 21 verso
+* 22 verso
+* 23 recto
+*28 recto weird symbol
+
+Other Stuff
+*27 recto there's something here...
+*25 recto has table of contents for book 33
+*26 Verso actual start of book 33
+*34 recto another weird symbol
+*35 recto another weird symbol
+*38 recto yet ANOTHER WEIRD SYMBOL
+*49 verso Book XXXIV starts
+
+
+Table of Contents - Folio 1, recto through Folio 2, recto
+marginal note, Folio 18, recto
+Another table of Contents - book 33(?) - Folio 25, recto
+table of contnets ends - folio 26, verso
+ - book number above beginning of text, "proemiun", in same hand writting as book number
+
+Folio  27 verso, Intertextual addition, in right column
+Folio 32 recto, medieval coffee stain?, shows through to 32 verso
+Folio 46 rect - interesting two numbers and a box around a roman numeral, following "hs" - probably referencing sesterces.
+Folio 47, verso - 2 edents - "Scipio" and "Tum", both in the right column
+Folio 49, verso, Heading for book 34
+Folio 50 recto, table of contents book 34
+Folio 51 verso, text of book 34 begins
+Folio 54 verso, large text break, middle of left column
+Folio 55 verso, "num tribus", marginal note far left of the page
+
+Several points where an extra line is added at the bottom of the right column on a recto page if the word is not complete on the line above. Maybe to prevent word from not being visible at at once? ex. 57 recto
+
+Folio 73, verso, indentation in left column (word rubbed out?),also, crammed in line near gutter and e-dent on next line in right column
+Folio 76 recto, heading and beginning of contents for book 35
+Folio 77 verso, end of table of contents, beginning of book 35 text
+Folio 79 verso, 3 edents: 2 in left column, 1 in right
+Folio 80 recto, 2 more edents one in each column
+Folio 82 recto, another mysterious stain
+ - verso, marginal note - correcting text lost by stain?
+Folio 83 recto, another edent, right column
+- verso, another edent
+
+Folio 109 verso, proavos + a deleted 'n'? And then high stop?
+
+Folio 112, recto, notable monument: Mausoleum of Hallicarnassus
+Folio 127, recto and verso, interesting side note in column
+Folio 128, recto - note at bottom of age
+Folio 135, recto - book 37, table of contents begins
+Folio 138 recto - table of contents ends
+
+Folio 142, recto - interesting discoloration
+
+Folio 146 verso - completely blank
+Folio 149 "c.6" and  "t" shaped note inside text
+
+Folio 153 - hole
+
+Folio 164 - c.13 and a "t" within text and other note
+
+Folio 165 verso "t" + C.19, end "EXPLICIT"
+
+rest, blank pages
+167- not numbered
+
+
+
+Notes
+
+Folio 4
+possible appearance of a semi-colon
