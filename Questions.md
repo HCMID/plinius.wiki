@@ -74,6 +74,7 @@ Folio 83 recto, another edent, right column
 Folio 109 verso, proavos + a deleted 'n'? And then high stop?
 
 Folio 112, recto, notable monument: Mausoleum of Hallicarnassus
+Folio 114, verso, Catullus spelled differently in 2 appearances
 Folio 127, recto and verso, interesting side note in column
 Folio 128, recto - note at bottom of age
 Folio 135, recto - book 37, table of contents begins
