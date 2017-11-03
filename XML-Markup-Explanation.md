@@ -2,7 +2,7 @@
 
 _Boxing Rules_
 
--When you write in XML, you'll notice that all the individual chunks of texts act like boxes; that is, they are all contained within walls. The "walls" are bracketed words that specify what is contained in the box. Here is an example:
+When you write in XML, you'll notice that all the individual chunks of texts act like boxes; that is, they are all contained within walls. The "walls" are bracketed words that specify what is contained in the box. Here is an example:
 
      <p>I am a completely random statement</p>
 
