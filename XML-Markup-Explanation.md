@@ -6,16 +6,16 @@ Each individual chunk of XML text is contained within tags. The bracketed tags s
 
      <p>I am a completely random statement</p>
 
-     This example shows a chunk of text contained within "p" tags, which specify that the text
-     is a paragraph. The first tag introduces the text, and the second tag - note that there 
-     is a forward-slash before the "p" this time - closes the box.
+     This example shows a chunk of text contained within "p" tags, which specify that the 
+     text is a paragraph. The first tag introduces the text, and the second tag - note that
+     there is a forward-slash before the "p" this time - closes the box.
 
 Smaller tags can also be nested within larger, encompassing tags, as shown in the example below:
 
      <body><p>I am another completely random statement</p></body>
 
-     This example shows that a chunk of text is a "p", or paragraph, contained within a "body",
-     or the main body of the text you're scripting.
+     This example shows that a chunk of text is a "p", or paragraph, contained within a 
+     "body", or the main body of the text you're scripting.
 
 Each XML document for Manuscripts, Inscriptions, and Documents Club has a particular sequence of tags. See the example below for an explanation, between asterisks, of the functions of each box. If you would like, you can also copy a previously finished XML document and then change the contents to suit your current work. 
 
@@ -24,27 +24,29 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
          <teiHeader>
            <fileDesc>
              <titleStmt>
-               <title> *Insert the manuscript's title here, such as "Natural History"* </title>
-                 <author> *Insert the author's name here, such as "Pliny the Elder"* </author>
-                   <editor> *Insert an MID editor's name here, such as "John Smith". There can
-                   be multiple "editor" boxes, one for each editor.* </editor>
+               <title> *Insert the manuscript's title here, such as "Natural History"* 
+               </title>
+                 <author> *Insert the author's name here, such as "Pliny the Elder"* 
+                 </author>
+                   <editor> *Insert an MID editor's name here, such as "John Smith". There
+                   can be multiple "editor" boxes, one for each editor.* </editor>
              </titleStmt>
            <publicationStmt>
-             <p> *Who published the document? We usually write "Digitally published through HC
-             MID".* </p>
+             <p> *Who published the document? We usually write "Digitally published through
+             HC MID".* </p>
            </publicationStmt>
            <sourceDesc>
-             <p> *What source did you look at when transcribing into the XML? One example could
-             be "Edited directly from manuscript photography of Pliny the Elder's Bamberg 
-             Manuscript".* </p>
+             <p> *What source did you look at when transcribing into the XML? One example 
+             could be "Edited directly from manuscript photography of Pliny the Elder's 
+             Bamberg Manuscript".* </p>
            </sourceDesc>
          </fileDesc>
        </teiHeader>
          <text>
            <body>
              <div n="36" > *This means that we're working on the manuscript's 36th book.*
-               <div n="114r"> *This means that we're working on folio 114 recto of the text. 
-               Versos are labeled "v" instead of "r".*
+               <div n="114r"> *This means that we're working on folio 114 recto of the 
+               text. Versos are labeled "v" instead of "r".*
                  <p> *This section is where you transcribe and mark up the actual text!*
                  </p>
                </div>
