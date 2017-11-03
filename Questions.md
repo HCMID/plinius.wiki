@@ -77,6 +77,8 @@ Folio 112, recto, notable monument: Mausoleum of Hallicarnassus
 
 Folio 114, verso, Catullus spelled differently in 2 appearances
 
+Folio 114, verso, possible missing word
+
 Folio 127, recto and verso, interesting side note in column
 
 Folio 128, recto - note at bottom of age
