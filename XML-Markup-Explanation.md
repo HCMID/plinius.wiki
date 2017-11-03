@@ -12,6 +12,7 @@ _Boxing Rules_
 
 Smaller boxes can also be nested within larger boxes, as shown in the example below:
 
-< body >< p >I am another completely random statement< /p >< /body >"
+     < body >< p >I am another completely random statement< /p >< /body >"
 
-This example shows that a chunk of text is a "p", or paragraph, contained within a "body", or the main body of the text you're scripting.
+     This example shows that a chunk of text is a "p", or paragraph, contained within a "body", or the main body of the 
+     text you're scripting.
