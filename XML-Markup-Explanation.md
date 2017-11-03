@@ -83,3 +83,7 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
 * rs: This tag expresses a general-purpose name, whose type is specified with "type=" within the tag. We use the rs tag for ethnic groups. You can find or create a URN for an rs type="ethnic" in the plinius / datasets / ethnic.cex file.
 
       <rs type="ethnic" n=" *insert URN here* "> *insert ethnic name from text here* </rs>
+
+* unclear: This tag expresses that something within the text is unclear.
+
+      <unclear> *garbled word here* </unclear>
