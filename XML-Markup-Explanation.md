@@ -87,3 +87,12 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
 * unclear: This tag expresses that something within the text is unclear.
 
       <unclear> *garbled word here* </unclear>
+
+* num: This tag is used for cardinal numbers (1, 2, 3, etc) and ordinal numbers (1st, 2nd, 3rd, etc). Use the num tag with "type" equal to either "cardinal" or "ordinal", and a "value" attribute giving the numeric value. 
+
+      <num type="ordinal" value="7">VII</num>
+      <num type="cardinal" value="7">
+
+* w: This tag is used to specify that everything inside it is a single word. XML does not consider whitespace, and every tag separates text chunks into new words. Nest all the tags applied to a single word into the w tag.
+
+      <w>admis<unclear>s</unclear>um</w>
