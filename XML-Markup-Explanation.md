@@ -66,8 +66,12 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
       For abbreviations: <choice><abbr> *abbreviated form here* </abbr><expan> *expanded form here* </expan></choice>
       For corrections: <choice><sic> *word as it is* </sic><corr> *corrected form of the word* </corr></choice>
 
-* persName: This tag expresses a human, character, or deity's name. You can find or create a URN for the persName in the plinius / datasets / persons.cex file.
+* persName: This tag expresses a human, character, or deity's name. You can find or create a URN for the persName in the plinius / datasets / persons.cex file. 
 * placeName: This tag expresses a place's name. You can find or create a URN for the placeName in the plinius / datasets / places.cex file.
 
       For persNames: <persName n=" *insert URN here* "> *insert name from text here* </persName>
       For placeNames: <placeName n=" *insert URN here* "> *insert name from text here* </placeName>
+
+* rs: This tag expresses a general-purpose name, whose type is specified with "type=" within the tag. We use the rs tag for ethnic groups. You can find or create a URN for an rs type="ethnic" in the plinius / datasets / ethnic.cex file.
+
+      <rs type="ethnic" n=" *insert URN here* "> *insert ethnic name from text here* </rs>
