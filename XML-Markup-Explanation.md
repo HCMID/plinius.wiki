@@ -1,6 +1,4 @@
-### **A Basic Explanation of XML**
-
-#### _Tagging Rules_
+### **Tagging Rules**
 
 Each individual chunk of XML text is contained within tags. The bracketed tags specify what is contained within them. Here is an example:
 
@@ -55,7 +53,7 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
          </text>
        </TEI>
 
-#### _Current Tag List_
+### **Current Tag List**
 
 Tags nested within the "p" tag demonstrate particularly notable aspects of the manuscript's text itself. Below you will find explanations and examples of tags you might use in your markup.
 
