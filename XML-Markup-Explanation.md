@@ -55,16 +55,15 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
 
 Tags nested within the "p" tag demonstrate particularly notable aspects of the manuscript's text itself. Below you will find explanations and examples of tags you might use in your markup.
 
-     <choice>: This tag expresses a choice between two options and must be used when you see an inconsistent abbreviation 
+* choice: This tag expresses a choice between two options and must be used when you see an inconsistent abbreviation 
      or a corrected error.
-     <abbr>: This tag expresses a word in the text that is abbreviated. We only use this tag for abbreviations that do not 
+* abbr: This tag expresses a word in the text that is abbreviated. We only use this tag for abbreviations that do not 
      appear often.
-     <expan>: This is the natural expansion of an abbreviated word.
-     <sic>: This is a word as-is in the text, regardless of its errors.
-     <corr>: This expresses the form of a word as corrected in the text.
+* expan: This is the natural expansion of an abbreviated word.
+* sic: This is a word as-is in the text, regardless of its errors.
+* corr: This expresses the form of a word as corrected in the text.
 
-          Examples:
-          For abbreviations: <choice><abbr> *abbreviated form here* </abbr><expan> *expanded form here* </expan></choice>
-          For errors: <choice><sic> *word as it is* </sic><corr> *corrected form of the word* </corr></choice>
+     For abbreviations: <choice><abbr> *abbreviated form here* </abbr><expan> *expanded form here* </expan></choice>
+     For errors: <choice><sic> *word as it is* </sic><corr> *corrected form of the word* </corr></choice>
      
      
