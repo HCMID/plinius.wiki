@@ -107,3 +107,6 @@ Notes
 
 Folio 4
 possible appearance of a semi-colon
+
+Hunt for Praenomina staring with G
+- Folio 144 R: Gaius abbreviated with G rather than C
