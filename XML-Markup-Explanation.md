@@ -17,7 +17,7 @@ Smaller boxes can also be nested within larger boxes, as shown in the example be
      This example shows that a chunk of text is a "p", or paragraph, contained within a "body", or the main body of the 
      text you're scripting.
 
-Each XML document for Manuscripts, Inscriptions, and Documents Club has a particular sequence of boxes. See the example below for an explanation of its functions. If you would like, you can also copy a previously finished XML document and then change the contents to suit your current work.
+Each XML document for Manuscripts, Inscriptions, and Documents Club has a particular sequence of boxes. See the example below for an explanation, between asterisks, of the functions of each box. If you would like, you can also copy a previously finished XML document and then change the contents to suit your current work. 
 
      <?xml version="1.0" encoding="UTF-8"?>
        <TEI xmlns="http://www.tei-c.org/ns/1.0">
