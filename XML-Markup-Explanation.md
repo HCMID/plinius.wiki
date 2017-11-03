@@ -21,7 +21,7 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
 
      <?xml version="1.0" encoding="UTF-8"?>
        <TEI xmlns="http://www.tei-c.org/ns/1.0">
-         <teiHeader>
+         **<teiHeader>**
            <fileDesc>
              <titleStmt>
                <title>Pliny the Elder's Natural History</title>
