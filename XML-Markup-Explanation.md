@@ -45,8 +45,8 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
          <text>
            <body>
              <div n="36" > *This means that we're working on the manuscript's 36th book.*
-               <div n="114r"> *This means that we're working on folio 114 recto of the 
-               text. Versos are labeled "v" instead of "r".*
+               <div n="114r"> *This means that we're working on folio 114 recto of the text.
+               Versos are labeled "v" instead of "r".*
                  <p> *This section is where you transcribe and mark up the actual text!*
                  </p>
                </div>
