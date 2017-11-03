@@ -1,6 +1,6 @@
-**A Basic Explanation of XML**
+###**A Basic Explanation of XML**###
 
-_Boxing Rules_
+####_Boxing Rules_####
 
 When you write in XML, you'll notice that all the individual chunks of texts act like boxes; that is, they are all contained within walls. The "walls" are bracketed words that specify what is contained in the box. Here is an example:
 
