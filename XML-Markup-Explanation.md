@@ -55,7 +55,7 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
          </text>
        </TEI>
 
-#### _In-Text Tagging_
+#### _Current Tag List_
 
 Tags nested within the "p" tag demonstrate particularly notable aspects of the manuscript's text itself. Below you will find explanations and examples of tags you might use in your markup.
 
