@@ -1,6 +1,6 @@
 ### **A Basic Explanation of XML**
 
-#### _Boxing Rules_
+#### _Tagging Rules_
 
 Each individual chunk of XML text is contained within tags. The bracketed tags specify what is contained within them. Here is an example:
 
@@ -50,3 +50,5 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
            </body>
          </text>
        </TEI>
+
+#### _In-Text Tagging_
