@@ -21,30 +21,29 @@ Each XML document for Manuscripts, Inscriptions, and Documents Club has a partic
 
      <?xml version="1.0" encoding="UTF-8"?>
        <TEI xmlns="http://www.tei-c.org/ns/1.0">
-         **<teiHeader>**
+         <teiHeader>
            <fileDesc>
              <titleStmt>
-               <title>Pliny the Elder's Natural History</title>
-                 <author>Pliny the Elder</author>
-                   <editor>Michael Raheb</editor>
-                   <editor>Jack Champagne</editor>
-                   <editor>Jack Sutter</editor>
-                   <editor>Jeffrey Dickinson</editor>
-                   <editor>Robbie Welsh</editor>
+               <title>*Insert the manuscript's title here, such as "Natural History"*</title>
+                 <author>*Insert the author's name here, such as "Pliny the Elder"*</author>
+                   <editor>*Insert an MID editor's name here, such as "John Smith". There can be multiple "editor" boxes, 
+                   one for each editor.</editor>
              </titleStmt>
            <publicationStmt>
-             <p>Digitally published through HC MID</p>
+             <p>*Who published the document? We usually write "Digitally published through HC MID".*</p>
            </publicationStmt>
            <sourceDesc>
-             <p>Edited directly from manuscript photography of Pliny the Elder's Bamberg Manuscript</p>
+             <p>*What source did you look at when transcribing into the XML? One example could be "Edited directly from 
+             manuscript photography of Pliny the Elder's Bamberg Manuscript".*</p>
            </sourceDesc>
          </fileDesc>
        </teiHeader>
          <text>
            <body>
-             <div n="36" >
-               <div n="114r">
-                 <p> 
+             <div n="36" > *This means that we're working on the manuscript's 36th book.*
+               <div n="114r"> *This means that we're working on folio 114 recto of the text. Versos are labeled "v" 
+               instead of "r".*
+                 <p> *This section is where you transcribe and mark up the actual text!*
                  </p>
                </div>
              </div>
