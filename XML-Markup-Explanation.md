@@ -63,7 +63,7 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
 * sic: This is a word as-is in the text, regardless of its errors.
 * corr: This expresses the form of a word as corrected in the text.
 
-     For abbreviations: <choice><abbr> *abbreviated form here* </abbr><expan> *expanded form here* </expan></choice>
-     For corrections: <choice><sic> *word as it is* </sic><corr> *corrected form of the word* </corr></choice>
+      For abbreviations: <choice><abbr> *abbreviated form here* </abbr><expan> *expanded form here* </expan></choice>
+      For corrections: <choice><sic> *word as it is* </sic><corr> *corrected form of the word* </corr></choice>
      
      
