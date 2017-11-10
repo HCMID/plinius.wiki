@@ -89,6 +89,10 @@ Folio 114, verso, Catullus spelled differently in 2 appearances
 
 Folio 114, verso, possible missing word
 
+Folio 114, verso, Strike through number, and also incorrect number
+
+Folio 114, verso, heo = Chios
+
 Folio 127, recto and verso, interesting side note in column
 
 Folio 128, recto - note at bottom of age
