@@ -12,7 +12,8 @@
 
 * A symbol that looks like a macron on the end of or within a word typically adds the letter "m". Record it in the XML as 
 "m" following the letter which supports the macron.
-  * A macron over "m" in a person's name is an abbreviation of Marcus. =
+  * A macron over "m" in a person's name is an abbreviation of Marcus. 
+  * If a Roman name is abbreviated, mark the end with a period (ex. "m." for M in the Marcus).
 
 * The word "quib:" is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent. 
   * Any other words that end in "b" and have a following middot must likewise be recorded in the XML with the ending "bus".
