@@ -15,6 +15,8 @@
 
 * An "e" with a small line trailing beneath it is called a ligature. This particular type is a variant letter form where "a" and "e" are merged into a single character. Record it in the XML as "ae".
 
+* A letter that looks somewhat like a "y" with a dot above it is an Ancient Greek upsilon. Record it in the XML as a "y".
+
 ### Abbreviations
 
 * The word "quib:" is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent. 
