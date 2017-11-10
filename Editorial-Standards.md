@@ -25,5 +25,6 @@
 
 * All Roman numbers must be recorded in the XML, capitalized, and written in "num" notation.
 
+* A line over numerals indicates that they are multiplied by 1000. 
 
 
