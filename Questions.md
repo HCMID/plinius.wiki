@@ -120,3 +120,5 @@ possible appearance of a semi-colon
 
 Hunt for Praenomina staring with G
 - Folio 144 R: Gaius abbreviated with G rather than C
+
+* D (as in Roman numeral) is slashed out on Folio 144 V. Possible way to distinguish the charter as an numeral? 
