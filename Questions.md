@@ -1,37 +1,47 @@
+# Editing notes and Questions
+A list of markings, questions, and observations from the Bamberg manuscript. Treat this as a semi-organized cataloged of random observations.
+ 
+## Markings
+
+* Odd hook shaped symbol. It looks like such:
+
+![](https://s12.postimg.org/piqq5q5tp/Weird_picture.png/)
+
+    List of appearances:
+    * Folio 8 verso
+    * Folio 11 recto
+    * Folio 12 recto
+    * Folio 12 Verso
+    * Folio 15 Verso
+    * Folio 8 verso
+    * Folio 11 recto
+    * Folio 12 recto
+    * Folio 12 Verso
+    * Folio 15 Verso
+    * Folio 17 recto
+    * Folio 17 Verso
+    * Folio 18 Verso
+    * Folio 19 recto
+    * Folio 19 verso
+    * Folio 20 recto
+    * Folio 21 verso
+    * Folio 22 verso
+    * Folio 23 recto
+    * Folio 28 recto 
 
 
 
-Editing notes
+
 
 Notes from Original Text Transcription (Fall 2016) on unusual notes or characters:
 Book XXXII starts on Folio 2 verso
 
 
 Weird Symbol:
-![](https://s12.postimg.org/piqq5q5tp/Weird_picture.png/)
 
 What is this???
 List of Apperance (thus far)
-* -Folio 8 verso
-* -Folio 11 recto
-* -Folio 12 recto
-* -Folio 12 Verso
-* -Folio 15 Verso
-* -Folio 8 verso
-* -Folio 11 recto
-* -Folio 12 recto
-* -Folio 12 Verso
-* -Folio 15 Verso
-* -Folio 17 recto
-* 17 Verso
-*18 Verso
-* 19 recto
-* 19 verso
-* 20 recto
-* 21 verso
-* 22 verso
-* 23 recto
-*28 recto weird symbol
+
 
 Other Stuff
 *27 recto there's something here...
