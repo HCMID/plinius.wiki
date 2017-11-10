@@ -15,53 +15,17 @@ Topics to cover:
 
 2) At this point(beginning of book 36), the capital letters with in the Bamberg manuscript marking sections,correspond to the chapter divisions marked by Roman numerals in the Loeb edition. (2/10/2017) 3/24/2017: At the beginning of Chapter IV this no longer appears to be the case; note the same on folio 113 verso, where section five starts with "Haec sint" within the text. Previous to it, "sunt" and "nec" are e-dented and do not correspond to the Loeb.)
 
-3) & (ampersand), not an abbreviation, a variant letter form of "et", it is a variant letter form (seen as final syllables of verbs ending in et (e)
-
-4) highstop in manuscript, indicated by ":"
-
-
-5) a)for ethnic group, use rs type "ethnic"
-   b)for adjectival place name use rs type "geographic"
-
-6) for a correction with in text by scribe
-
-< choice >
-< sic > _____ < /sic >
-< corr >______< /corr >
-< choice >
-
-7)for abbreviation and expansion
-
-< choice >
-< abbr > ____ < /abbr >
-< expan > ____ < /expan >
-< /choice >
-
-In Folio 119R, in the leftmost column there is an unusual space between what appears to be the end of a sentence and the beginning of the next, however there is no punctuation.  Rich says it's weird.  What do we do?
-
-8) for an abbreviation followed by a highstop-like symbol/abbreviation symbol, mark with " ' " (apostrophe)
-
-9) "quib" followed by a "high stop" is short for "quibus"; "vitib" followed by a high stop is short for "vitibus." Examples on Folio 109, Verso. Abbreviations that end in "b" and are followed by a "high stop" indicate that the ending "us" should be supplied. (This works because Latin words don't end in the letter "b," so if a word SEEMS to end in the letter "b", it must be an abbreviation. If a high stop follows, say, the letter "n", it's probably just a regular high stop, because Latin words frequently end in the letter "n.") It may be an indication of a contraction, like an apostrophe in english, or possibly an elision. An example of this is in Folio 109V where the qord quoq is followed by a high stop, probably indicating quoque.  The following work is eorum.
+* In Folio 119R, in the leftmost column there is an unusual space between what appears to be the end of a sentence and the beginning of the next, however there is no punctuation.  Rich says it's weird.  What do we do?
 
 10) Section I: ipsa^e.Upside down "carat" (^) at the end of a line seems to indicate that the word continues on the next line (as in English when a hyphen is used at the end of a line to indicate continuation of a word). In this case, what appears at the end of a line is "ipsa" and the word finishes with an "e" on the next line to create the word ipsae. The scribe, though, seems to have decided that the "e" is a mistake and has put a dot over it to delete it. (So perhaps the ms being copied has "ipsae" and the scribe thinks it needs to be corrected?)
 
-11) Macron indicates "m", .e.g. etia(macron)num
-
-12) We previously thought that all low stops were periods. This may not be the case, since some low stops may be used more like a coma than a period (36.1, folio 220, recto " patem. huc illuc ". All low stops, whether they may behave as a coma or period, will be marked with a period .
-
 13) In Section I, there is a mark at the end of "sine" (in "sine iis") that we cannot identify.
-
-14) For numbers in roman numbers, they will be recorded all in caps. ex. (CCC.LX:) Folio 108, verso
 
 15) Macron over "m" in a person name is an abbreviation of Marcus. (Folio 108, verso)
 
 16) "Ueru" capitalized, but not at the beginning of a chapter or section. It is in the middle of the text of the column, not e-dented like other capitalized letter with correspond to section headings.
 
-17) apostrophe-like symbol (ex. Folio 108), note with asterisk "*". Provisionally, we think it might be an indicator of a change in section/paragraph.
-
 18) multiple corrections of etiamne from "etianne" (Folio 108, verso) - indications that later scribe went back and corrected? - very strange for same person to go back and correction the same mistake multiple times. 3/24/2017: we just encountered the same mistake for a third time--etiannum corrected to etiamnum, at the beginning of Chapter IV.
-
-19) If a Roman name is abbreviated, mark the end with a period. (ex. "m." for M in the Marcus)
 
 20) There is an inconsistency in the way the way the scribe notes Marcus Scaurus. In the first appearance of his name on 108 verso, it is written "Scaurii". Later on the same folio, it is written "Scauri", with first "i" omitted. (Note: the second one is consistent with the Latin in the Loeb addition and the first is not.)
 
@@ -86,5 +50,3 @@ In Folio 119R, in the leftmost column there is an unusual space between what app
 < orig > _____ < /orig >
 < reg >______< /reg >
 < choice >
-
-30) a)for numbers (cardinal and ordinal), use num element with "type" attribute equal to either  "cardinal"  or "ordinal", and a "value" attribute giving the numeric value.  Example:  `<num type="ordinal" value="60">lx</num>`
