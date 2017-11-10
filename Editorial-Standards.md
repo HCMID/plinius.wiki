@@ -21,6 +21,9 @@
   * Any other words that end in "q" and have a following middot must likewise be recorded in the XML with the ending 
   "que".
 
+### Numbers
+
+* All Roman numbers must be recorded in the XML, capitalized, and written in "num" notation.
 
 
 
