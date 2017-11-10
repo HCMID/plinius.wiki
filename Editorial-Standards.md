@@ -4,9 +4,7 @@
 
 * A middot in the manuscript, which looks like a period at the middle of a line instead of at the bottom, must be recorded in the XML as ":". 
 
-* A period in the manuscript looks like a standard period and must be recorded as such.
-
-* A comma in the manuscript looks like a standard comma and must be recorded as such.
+* A lowstop in the manuscript looks like a standard period or a comma and must always be recrorded as a period.
 
 ### Variant Letters & Standard Abbreviations
 
