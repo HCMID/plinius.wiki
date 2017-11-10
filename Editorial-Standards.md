@@ -6,14 +6,16 @@
 
 * A lowstop in the manuscript looks like a standard period or a comma and must always be recrorded as a period.
 
-### Variant Letters & Standard Abbreviations
+* An apostrophe-like or "7" shaped symbol at the end of or within a line notes a change of section. Record it in the XML 
+  with "*".
+
+### Variant Letter Forms
 
 * A symbol that appears to be "&" (ampersand) is not an abbreviation. It is a variant letter form of "et", whether it is present as one word or included within an individual word. Record it in the XML as "et".
 
-* A symbol that looks like a macron on the end of or within a word typically adds the letter "m". Record it in the XML as 
-"m" following the letter which supports the macron.
-  * A macron over "m" in a person's name is an abbreviation of Marcus. 
-  * If a Roman name is abbreviated, mark the end with a period (ex. "m." for M in the Marcus).
+* An "e" with a small line trailing beneath it is called a ligature. This particular type is a variant letter form where "a" and "e" are merged into a single character. Record it in the XML as "ae".
+
+### Abbreviations
 
 * The word "quib:" is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent. 
   * Any other words that end in "b" and have a following middot must likewise be recorded in the XML with the ending 
@@ -23,8 +25,10 @@
   * Any other words that end in "q" and have a following middot must likewise be recorded in the XML with the ending 
   "que".
 
-* An apostrophe-like or "7" shaped symbol at the end of or within a line notes a change of section. Record it in the XML 
-  with "*".
+* A symbol that looks like a macron on the end of or within a word typically adds the letter "m". Record it in the XML as 
+"m" following the letter which supports the macron.
+  * A macron over "m" in a person's name is an abbreviation of Marcus. 
+  * If a Roman name is abbreviated, mark the end with a period (ex. "m." for M in the Marcus).
 
 ### Numbers
 
