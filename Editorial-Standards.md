@@ -16,11 +16,15 @@
   * If a Roman name is abbreviated, mark the end with a period (ex. "m." for M in the Marcus).
 
 * The word "quib:" is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent. 
-  * Any other words that end in "b" and have a following middot must likewise be recorded in the XML with the ending "bus".
+  * Any other words that end in "b" and have a following middot must likewise be recorded in the XML with the ending 
+  "bus".
 
 * The word "atq:" is the same as "atque". Record it in the XML as "atque" because the abbreviation is consistent. 
   * Any other words that end in "q" and have a following middot must likewise be recorded in the XML with the ending 
   "que".
+
+* An apostrophe-like or "7" shaped symbol at the end of or within a line notes a change of section. Record it in the XML 
+  with "*".
 
 ### Numbers
 
