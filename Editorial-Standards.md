@@ -12,12 +12,13 @@
 
 * A symbol that appears to be "&" (ampersand) is not an abbreviation. It is a variant letter form of "et", whether it is present as one word or included within an individual word. Record it in the XML as "et".
 
-* A symbol that looks like a macron on the end of the word typically adds an accusative ending. Record it in the XML as "um".
+* A symbol that looks like a macron on the end of the word typically adds an accusative ending. Record it in the XML as "m".
 
-* The word "quib." is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent.
+* The word "quib:" is the same as "quibus". Record it in the XML as "quibus" because the abbreviation is consistent. 
+*  Any other words that end in "b" and have a following middot must likewise be recorded in the XML with the ending "us".
 
-* The word "atq." is the same as "atque". Record it in the XML as "atque" because the abbreviation is consistent.
-
+* The word "atq:" is the same as "atque". Record it in the XML as "atque" because the abbreviation is consistent. 
+*  Any other words that end in "q" and have a following middot must likewise be recorded in the XML with the ending "que".
 
 
 
