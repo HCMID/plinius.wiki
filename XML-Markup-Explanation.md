@@ -86,7 +86,7 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
 
       <unclear> *garbled word here* </unclear>
 
-* num: This tag is used for cardinal numbers (1, 2, 3, etc) and ordinal numbers (1st, 2nd, 3rd, etc). Use the num tag with "type" equal to either "cardinal" or "ordinal", and a "value" attribute giving the numeric value. 
+* num: This tag is used for cardinal numbers (1, 2, 3, etc) and ordinal numbers (1st, 2nd, 3rd, etc). Use the num tag with "type" equal to either "cardinal" or "ordinal", and a "value" attribute giving the numeric value. Feel free to include a group of numbers within a single tag.
 
       <num type="ordinal" value="7">VII</num>
       <num type="cardinal" value="7">VII</num>
