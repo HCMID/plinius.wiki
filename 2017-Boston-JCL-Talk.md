@@ -4,6 +4,13 @@
 
 ---
 
+## Biography 
+* Who I am.
+* What do I do.
+* Why do I do it. 
+
+---
+
 ## Gaius Plinius Secundus
 
 * Roman equestrian from Northern Italy
@@ -43,6 +50,9 @@
 ![](https://i.imgur.com/iE4tRri.png)
 
 ---
+## So what do you do with all that?
+
+---
 
 ## Significance of Project
 * Gives insight into the creation of a manuscript
@@ -50,9 +60,8 @@
 
 ---
 
-## Plans for 2017-2018 Academic Year 
-* Begin work on the Leiden Manuscript 
-* Begin Comparison of Bamberg to Leiden 
+## Future plans. 
+* Begin work on another manuscript
 * Submit application to present at the Classical Association of New England 
 ---
 
