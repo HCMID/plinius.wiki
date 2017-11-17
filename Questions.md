@@ -93,6 +93,8 @@ Folio 114, verso, Strike through number, and also incorrect number
 
 Folio 114, verso, heo = Chios
 
+Folio 115, recto, word incorrectly edited, and with a "v" instead of "u", possibly different person
+
 Folio 127, recto and verso, interesting side note in column
 
 Folio 128, recto - note at bottom of age
