@@ -16,6 +16,7 @@
 * Roman equestrian from Northern Italy
 * 23 CE-79 CE
 * Military career under Vespasian
+* Naturalist 
 * Died in the eruption of Vesuvius in 79 CE
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/49/Pliny_the_Elder.png)
@@ -47,16 +48,21 @@
 ![](https://i.imgur.com/ExLPPd1.png)
 
 --- 
+## So what do you do with all that?
+---
+
 ![](https://i.imgur.com/iE4tRri.png)
 
 ---
-## So what do you do with all that?
+
+
 
 ---
 
-## Significance of Project
+## Why Am I Spending my Fridays on This?
 * Gives insight into the creation of a manuscript
 * This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
+* It's fun!
 
 ---
 
