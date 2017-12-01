@@ -131,3 +131,9 @@ Hunt for Praenomina staring with G
 
 Folio 115 R
 Use of a "macron" to indicate m in the middle of the words
+
+Folio 115 V
+Appears to contain a scholion
+
+Folio 128 r
+Appears to contain a scholion 
