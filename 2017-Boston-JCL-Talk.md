@@ -45,13 +45,13 @@
 
 ---
 
-![](https://i.imgur.com/ExLPPd1.png)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00216.tif&RGN=0.2200,0.1135,0.6900,0.7334&wID=5000&CVT=JPEG)
 
 --- 
 ## So what do you do with all that?
 ---
 
-![](https://i.imgur.com/iE4tRri.png)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00243.tif&RGN=0.08800,0.1410,0.7430,0.6879&wID=5000&CVT=JPEG)
 
 ---
 Sample Transcription
