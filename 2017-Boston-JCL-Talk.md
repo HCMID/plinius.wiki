@@ -56,7 +56,7 @@
 ---
 Sample Transcription
 
-![](https://i.imgur.com/pJe8iUN.png)
+![](https://i.imgur.com/kPaYZN6.png)
 
 
 ---
@@ -66,10 +66,5 @@ Sample Transcription
 * This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
 * It's fun!
 
----
-
-## Future plans. 
-* Begin work on another manuscript
-* Submit application to present at the Classical Association of New England 
 ---
 
