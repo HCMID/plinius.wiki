@@ -51,12 +51,12 @@
 ## So what do you do with all that?
 ---
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00243.tif&RGN=0.08800,0.1410,0.7430,0.6879&wID=5000&CVT=JPEG)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00232.tif&RGN=0.2360,0.1393,0.6950,0.6913&wID=5000&CVT=JPEG)
 
 ---
 Sample Transcription
 
-![](https://i.imgur.com/kPaYZN6.png)
+![](https://i.imgur.com/AnarDSo.png)
 
 
 ---
