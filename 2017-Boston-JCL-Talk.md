@@ -48,7 +48,9 @@
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00216.tif&RGN=0.2200,0.1135,0.6900,0.7334&wID=5000&CVT=JPEG)
 
 --- 
+
 ## So what do you do with all that?
+
 ---
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00232.tif&RGN=0.2360,0.1393,0.6950,0.6913&wID=5000&CVT=JPEG)
