@@ -1,4 +1,4 @@
-!(http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00243.tif&RGN=0.5950,0.1376,0.1570,0.03267&wID=5000&CVT=JPEG)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00243.tif&RGN=0.5950,0.1376,0.1570,0.03267&wID=5000&CVT=JPEG)
 
 urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00243@0.5950,0.1376,0.1570,0.03267
 
