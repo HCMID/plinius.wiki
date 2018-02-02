@@ -1,0 +1,1 @@
+Book 36 section 11:  line 54 in Bamberg omits the word Liberis; does Leiden do this?
