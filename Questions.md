@@ -137,3 +137,6 @@ Appears to contain a scholion
 
 Folio 128 r
 Appears to contain a scholion 
+
+Folio 121 v
+eptaphonon does the mid dot equate to a rough breathing mark
