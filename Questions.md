@@ -141,3 +141,4 @@ Appears to contain a scholion
 Folio 121 v
 eptaphonon does the mid dot equate to a rough breathing mark
 dots over and below n
+right column, accidisse totiens & to e t possibly means scribes were reading not listening.
