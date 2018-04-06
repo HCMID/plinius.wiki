@@ -135,6 +135,9 @@ Use of a "macron" to indicate m in the middle of the words
 Folio 115 V
 Appears to contain a scholion
 
+Folio 117 V
+tiberi vs. tiberii?
+
 Folio 128 r
 Appears to contain a scholion 
 
