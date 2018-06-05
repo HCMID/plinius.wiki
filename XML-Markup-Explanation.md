@@ -78,7 +78,7 @@ Tags nested within the "p" tag demonstrate particularly notable aspects of the m
       For placeNames: <placeName n=" *insert URN here* "> *insert name from text here*
                       </placeName>
 
-* rs: This tag expresses a general-purpose name, whose type is specified with "type=" within the tag. We use the rs tag for ethnic groups. You can find or create a URN for an rs type="ethnic" in the plinius / datasets / ethnic.cex file.
+* rs: This tag expresses a general-purpose name, whose type is specified with "type=" within the tag. We use the rs tag for ethnic groups (e.g. Cimbri) and personal adjectives (e.g. Claudian). You can find or create a URN for an rs type="ethnic" in the plinius / datasets / ethnic.cex file. For rs type ="padj" you can find or create a URN in plinius / datasets / persons.cex. Please note that the URN should refer to the specific individual that the personal adjective is referencing (e.g. Gaius Claudius Pulcher for Claudian).
 
       <rs type="ethnic" n=" *insert URN here* "> *insert ethnic name from text here* </rs>
 
