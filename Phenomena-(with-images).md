@@ -1,3 +1,11 @@
+![](urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00229@0.5780,0.2666,0.09500,0.02494)
+
+urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00229@0.5780,0.2666,0.09500,0.02494
+
+What is the bar doing over the u? It's in the middle of a word and a second "m" doesn't make sense. 
+Folio 113r
+
+
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00220.tif&RGN=0.6720,0.4402,0.01800,0.02150&wID=5000&CVT=JPEG)
 
 urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00220@0.6720,0.4402,0.01800,0.02150
