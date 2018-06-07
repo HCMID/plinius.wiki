@@ -7,6 +7,8 @@
 * An apostrophe-like or "7" shaped symbol at the end of or within a line notes a change of section. Record it in the XML 
   with "*".
 
+* A colon in the manuscript must be recorded as ";".
+
 ### Letter Forms
 
 * We are using this alphabet: Aa Bb Cc Dd Ee Ff Gg Hh Ii Ll Mm Nn Oo Pp Qq Rr Ss Tt Vu (X)x (Y)y (Z)z
