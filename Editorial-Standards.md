@@ -1,7 +1,5 @@
 ### Punctuation
 
-* A highstop in the manuscript, which looks like a period at the top of a line instead of at the bottom, must be recorded in the XML as "·". Some keyboards may not be easily able to type this character, so to see a pasteboard of hard-to-type characters, click [here.](http://homermultitext.github.io/hmt-docs/tips/pasteboard/)
-
 * A middot in the manuscript, which looks like a period at the middle of a line instead of at the bottom, must be recorded in the XML as ":". 
 
 * A lowstop in the manuscript looks like a standard period or a comma and must always be recrorded as a period.
@@ -31,13 +29,12 @@
 
 * A symbol that looks like a macron on the end of or within a word typically adds the letter "m". Record it in the XML as 
 "m" following the letter which supports the macron.
-  * A macron over "m" in a person's name is an abbreviation of Marcus. 
-  * If a Roman name is abbreviated, mark the end with a period (ex. "m." for M in the Marcus).
+  * A macron over "m" in a person's name is an abbreviation of Marcus.
 
 ### Numbers
 
-* We are using these numerals: D C L X V I
+* We are using these numerals: M(1000), D(500>, C(100), L(50), X(10), V(5), I(1), s(1/2)
 
-* All Roman numbers must be recorded in the XML, capitalized, and written in "num" notation.
+* All Roman numbers must be recorded in the XML, capitalized, and written in "num" notation. The "s" number should be lowercase.
 
 
