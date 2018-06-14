@@ -5,6 +5,7 @@ The purpose in creating a table of person names is to disambiguate proper nouns.
 * If possible record the entry number in the *Realencyclopädie* (RE), a massive encyclopedia of classical antiquity. This is especially useful in disambiguating individuals with the same name. The *Oxford Classical Dictionary* will often include the RE entry for persons. However, this is not a guarantee and it is usually worth checking the RE in Dinand if the RE entry number is missing. 
 * Do not provide an encyclopedia entry. Ideally, only provide as full a name as possible and the RE entry. e.g. 
 `urn:cite2:pliny:person.v1:p28#Lucius Licinius Lucullus (RE 104)`
+
 *Record deities in the person names table. Specific guidelines to be decided later. 
 
 An example of the process of recording the name of an individual: 
