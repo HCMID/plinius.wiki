@@ -11,3 +11,16 @@ Parsing software is available on machines in the lab in Fenwick 406.
 ### Configuration
 
 In the `tabulae` repository, make a copy of `conf.properties` for your pliny data (e.g., named `pliny.properties`).   The one line you need to edit is the line `datadir = datasets`.  Replace `datasets` with the full path to your pliny repository's morphology directory.  It will look something like `datadir = /FULL/PATH/TO/PLINY/plinius/morphology`.
+
+
+## Building a parser
+
+In the `tabulae` directory, open an sbt REPL.  From a bash shell: `sbt`.  You can then compile a parser with
+
+    fst plinius [CONFIG_FILE]
+
+where `CONFIG_FILE` is the name of your pliny configuration file.  E.g., you might run `fst plinius pliny.properties`.
+
+This will build a parser named `latin.a` in the subdirectory `parsers/plinius`.
+
+
