@@ -10,3 +10,8 @@ Welcome to the plinius wiki!
 ## Questions, problems
 
 -  an undifferentiated list of [observations and questions](Questions)
+
+
+## Morphological parsing
+
+[How to do it](Morphological-parsing)
