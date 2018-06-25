@@ -1,5 +1,16 @@
 Parsing software is available on machines in the lab in Fenwick 406.
 
+
+## Overview
+
+Once you have built a parser, a typical work cycle looks like this:
+
+1.  Generate a list of words to parse
+2.  Parse the list
+3.  If you find new vocabulary, edit the Pliny project's lexicon of stems
+4.  Rebuild the parser
+5.  Return to step 2 until you parse 100% of your target vocabulary
+
 ## Set up
 
 ### Software and data sets
