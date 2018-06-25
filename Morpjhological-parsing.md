@@ -2,9 +2,12 @@ Parsing software is available on machines in the lab in Fenwick 406.
 
 ## Set up
 
-
+### Software and data sets
 
 -  You should already have a clone of this repository ([plinius](https://github.com/HCMID/plinius.git))
 -  Clone the [tabulae system](https://github.com/neelsmith/tabulae) for building parsers
 -  For reference, you may also want to clone the data set for parsing [paradigms in Allen-Greenough](https://github.com/neelsmith/ag-morph)
 
+### Configuration
+
+In the `tabulae` repository, make a copy of `conf.properties` for your pliny data (e.g., named `pliny.properties`).   The one line you need to edit is the line `datadir = datasets`.  Replace `datasets` with the full path to your pliny repository's morphology directory.  It will look something like `datadir = /FULL/PATH/TO/PLINY/plinius/morphology`.
