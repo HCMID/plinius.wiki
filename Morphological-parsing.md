@@ -32,3 +32,7 @@ Create a file  listing one word per line.  Then from the `sbt` REPL, run:
 
 where `FILENAME` is the name of the file listing words.  (You can omit `FILENAME` if you put the words in a file named `wordslist.txt` in the `tabulae` directory.)
 
+## Editing the Pliny lexicon
+
+In the `plinius` repository, the directory `morphology/stems-tables` is where you edit the lexicon of stems.  It has one subdirectory for each type of analysis (roughly similar to parts of speech).  You may put as many files in these subdirectories as you like.  The only requirement is that the file name end in `.cex` (and please keep things sane by avoiding using white spaces in your file name, as you should generally do if you're creating data to exchange easily across the internet with users of multiple operating systems).  Each of these directories has a `README` file 
+
