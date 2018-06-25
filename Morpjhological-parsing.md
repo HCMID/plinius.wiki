@@ -17,10 +17,18 @@ In the `tabulae` repository, make a copy of `conf.properties` for your pliny dat
 
 In the `tabulae` directory, open an sbt REPL.  From a bash shell: `sbt`.  You can then compile a parser with
 
-    fst plinius [CONFIG_FILE]
+    fst plinius CONFIG_FILE
 
 where `CONFIG_FILE` is the name of your pliny configuration file.  E.g., you might run `fst plinius pliny.properties`.
 
 This will build a parser named `latin.a` in the subdirectory `parsers/plinius`.
 
+
+## Parsing a word list
+
+Create a file  listing one word per line.  Then from the `sbt` REPL, run:
+
+    parse plinius FILENAME
+
+where `FILENAME` is the name of the file listing words.  (You can omit `FILENAME` if you put the words in a file named `wordslist.txt` in the `tabulae` directory.)
 
