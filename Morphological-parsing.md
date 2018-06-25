@@ -35,7 +35,7 @@ where `CONFIG_FILE` is the name of your pliny configuration file.  E.g., you mig
 This will build a parser named `latin.a` in the subdirectory `parsers/plinius`.
 
 
-## Parsing a word list
+## Parsing a word list:  current option
 
 Create a file  listing one word per line.   You can use the program `fst-infl` to parse a word list from the bash shell in the `tabulae` root directory as follows: 
 
@@ -51,7 +51,7 @@ where `FILENAME` is the name of the file listing words.  (You can omit `FILENAME
 
 
 
-### PLANNED SBT TASK: not currently implemented
+### (PLANNED SBT TASK: not currently implemented)
 
 Then from the `sbt` REPL, run:
 
