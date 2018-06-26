@@ -37,7 +37,7 @@ This will build a parser named `latin.a` in the subdirectory `parsers/plinius`.
 
 ## Parsing a word list:  current option
 
-Create a file  listing one word per line.   You can use the program `fst-infl` to parse a word list from the bash shell in the `tabulae` root directory as follows: 
+Create a file  listing one word per line.   You can use the program `fst-infl` to parse a word list from the bash shell (NOT sbt) in the `tabulae` root directory as follows: 
 
 
     fst-infl parsers/plinius/latin.a FILENAME
