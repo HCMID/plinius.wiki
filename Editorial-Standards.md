@@ -1,13 +1,21 @@
 ### Punctuation
 
-* A middot in the manuscript, which looks like a period at the middle of a line instead of at the bottom, must be recorded in the XML as ":". 
+* A middot (a *punctus*) in the manuscript, which looks like a period at the middle of a line (pictured below) instead of at the bottom, must be recorded in the XML as ":".
+  * <img src="http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00223.tif&RGN=0.5100,0.5056,0.1260,0.03181&wID=5000&CVT=JPEG" width="250">
 
-* A lowstop in the manuscript looks like a standard period or a comma and must always be recrorded as a period.
+* A lowstop (also called a *punctus*) in the manuscript looks like a standard period or a comma and must always be recorded as a period.
+  * <img src="http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00221.tif&RGN=0.6070,0.6285,0.1240,0.03095&wID=5000&CVT=JPEG" width="250">
 
-* An apostrophe-like or "7" shaped symbol at the end of or within a line notes a change of section. Record it in the XML 
-  with "*".
+* A *punctus versus*, which looks like a period with a "7" on top, indicates a full stop. Record in the XML as `.^` That is, a period (`.`) followed by a carrot (`^`). 
+  * <img src="http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00221.tif&RGN=0.2660,0.2777,0.08900,0.03009&wID=5000&CVT=JPEG" width="250">
+
 
 * A colon in the manuscript must be recorded as ";".
+  * <img src="http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00223.tif&RGN=0.5610,0.6844,0.06000,0.03267&wID=5000&CVT=JPEG" width="250">
+
+
+* A *punctus interrogativus* (looks like a lightning bolt, pictured below) should be marked with `?`
+  * <img src="http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00220.tif&RGN=0.7110,0.5709,0.1150,0.03095&wID=5000&CVT=JPEG" width ="250">
 
 ### Letter Forms
 
@@ -15,7 +23,7 @@
 
 * A symbol that appears to be "&" (ampersand) is not an abbreviation. It is a variant letter form of "et", whether it is present as one word or included within an individual word. Record it in the XML as "et".
 
-* An "e" with a small line trailing beneath it is called a ligature. This particular type is a variant letter form where "a" and "e" are merged into a single character. Record it in the XML as "ae".
+* An "e" with a small line trailing beneath it is called a litguture used to indicate the dipthong "ae." Record it in the XML as "ae".
 
 * A letter that looks somewhat like a "y" with a dot above it is an Ancient Greek upsilon. Record it in the XML as a "y".
 
@@ -31,7 +39,7 @@
 
 * A symbol that looks like a macron on the end of or within a word typically adds the letter "m". Record it in the XML as 
 "m" following the letter which supports the macron.
-  * A macron over "m" in a person's name is an abbreviation of Marcus.
+  * A macron over a letter can sometimes be used to indicate an initial for a Roman's praenomen. For example, a macron over "m" may mean that "m" is actually an abbreviation for "Marcus." 
 
 ### Numbers
 
