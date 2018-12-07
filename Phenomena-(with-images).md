@@ -29,4 +29,4 @@ urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00243@0.4930,0.3500,0.06700,0.02064
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00243.tif&RGN=0.4930,0.3500,0.06700,0.02064&wID=5000&CVT=JPEG)
 
 urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00231@0.4669,0.6681,0.07718,0.03335
-Do these marks make something into a marker<
+Do these marks make something into a number?
