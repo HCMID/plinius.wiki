@@ -37,32 +37,21 @@
 
 ---
 
-
-
-[![](imgs/toc.jpg)](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00216.tif&RGN=0.2200,0.1135,0.6900,0.7334&wID=5000&CVT=JPEG)
-
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00216.tif&RGN=0.2200,0.1135,0.6900,0.7334&wID=5000&CVT=JPEG)
 
 
 ---
 
-## So what do you do with all that?
-
----
-
-[![](imgs/sample-page.jpg)](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00232.tif&RGN=0.2360,0.1393,0.6950,0.6913&wID=5000&CVT=JPEG)
-
----
-
-
-Sample Transcription
-
-![](https://i.imgur.com/pJe8iUN.png)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00215.tif&RGN=0.002259,0.01425,0.9721,0.9592&wID=5000&CVT=JPEG)
 
 
 ---
 
-## Why am I spending my Fridays on this?
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00232.tif&RGN=0.04367,0.01263,0.9556,0.9864&wID=5000&CVT=JPEG)
 
-* Gives insight into the creation of a manuscript
-* This includes the creation of the physical manuscript as well as the evolution over time when compared to other manuscripts
-* It's fun!
+---
+## 2019 Goals and Questions
+
+* Finish Book 36 Transcription
+* What does it mean, from the point of view of a great power, to catalog the world?
+* What does this tell us about the Carolingians? 
