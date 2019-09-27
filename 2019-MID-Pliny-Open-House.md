@@ -32,7 +32,7 @@
 
 * Covers books 32- 37 of the _Natural History_
 * Includes “art history” books on metal, painting, and stone
-* Written in the late of 9th c.
+* Written in the late of 9th century CE
 * One of the oldest manuscripts of Pliny
 
 ---
