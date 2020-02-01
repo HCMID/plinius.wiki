@@ -35,3 +35,9 @@ ROUGH BREATHING???????
 On folio 126v, we discovered what appears to be a rough breathing mark
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00256.tif&RGN=0.6563,0.6645,0.03050,0.02720&wID=250&CVT=JPEG)
+
+
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00257.tif&RGN=0.2511,0.7095,0.09940,0.02623&wID=5000&CVT=JPEG)
+
+Possible Correction?
+urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00257@0.2511,0.7095,0.09940,0.02623
