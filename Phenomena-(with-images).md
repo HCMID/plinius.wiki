@@ -1,3 +1,7 @@
+on folio 127 recto, image 257, there is a burn mark.
+
+
+
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/bamberg/sbb104imgs/v1/sbb00000104_00229.tif&RGN=0.5780,0.2666,0.09500,0.02494&wID=5000&CVT=JPEG4)
 
 urn:cite2:bamberg:sbb104imgs.v1:sbb00000104_00229@0.5780,0.2666,0.09500,0.02494
